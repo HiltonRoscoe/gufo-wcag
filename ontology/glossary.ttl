@@ -1,0 +1,824 @@
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#glossary> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ,
+                <https://hiltonroscoe.com/ns/gufo/wcag#conformance> ;
+    dc:title "gUFO-WCAG 2.1 glossary and input purposes"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """Each glossary definition is an individual of wcag:GlossaryEntry. Input purposes are the closed list in section 7. This module does not import HTML or CSS. The sRGB formula and the UNESCO tables stay with their citation records."""@en .
+
+dcterms:license a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+
+# Declared in this file so literal triples are data assertions, not annotations.
+wcag:purposeToken a owl:DatatypeProperty .
+
+wcag:entry-abbreviations a wcag:GlossaryEntry ;
+    rdfs:label "abbreviation"@en ;
+    skos:definition "The glossary meaning of abbreviation, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-accessibility-supported a wcag:GlossaryEntry ;
+    rdfs:label "accessibility supported"@en ;
+    skos:definition "The glossary meaning of accessibility supported, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-alternative-for-time-based-media a wcag:GlossaryEntry ;
+    rdfs:label "alternative for time-based media"@en ;
+    skos:definition "The glossary meaning of alternative for time-based media, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-ambiguous-to-users-in-general a wcag:GlossaryEntry ;
+    rdfs:label "ambiguous to users in general"@en ;
+    skos:definition "The glossary meaning of ambiguous to users in general, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-ascii-art a wcag:GlossaryEntry ;
+    rdfs:label "ASCII art"@en ;
+    skos:definition "The glossary meaning of ASCII art, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-assistive-technologies a wcag:GlossaryEntry ;
+    rdfs:label "assistive technology"@en ;
+    skos:definition "The glossary meaning of assistive technology, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-audio a wcag:GlossaryEntry ;
+    rdfs:label "audio"@en ;
+    skos:definition "The glossary meaning of audio, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-audio-descriptions a wcag:GlossaryEntry ;
+    rdfs:label "audio description"@en ;
+    skos:definition "The glossary meaning of audio description, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-audio-only a wcag:GlossaryEntry ;
+    rdfs:label "audio-only"@en ;
+    skos:definition "The glossary meaning of audio-only, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-blinking a wcag:GlossaryEntry ;
+    rdfs:label "blinking"@en ;
+    skos:definition "The glossary meaning of blinking, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-blocks-of-text a wcag:GlossaryEntry ;
+    rdfs:label "blocks of text"@en ;
+    skos:definition "The glossary meaning of blocks of text, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-captcha a wcag:GlossaryEntry ;
+    rdfs:label "CAPTCHA"@en ;
+    skos:definition "The glossary meaning of CAPTCHA, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-captions a wcag:GlossaryEntry ;
+    rdfs:label "captions"@en ;
+    skos:definition "The glossary meaning of captions, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-change-of-context a wcag:GlossaryEntry ;
+    rdfs:label "changes of context"@en ;
+    skos:definition "The glossary meaning of changes of context, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-conform a wcag:GlossaryEntry ;
+    rdfs:label "conformance"@en ;
+    skos:definition "The glossary meaning of conformance, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-conforming-alternate-versions a wcag:GlossaryEntry ;
+    rdfs:label "conforming alternate version"@en ;
+    skos:definition "The glossary meaning of conforming alternate version, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-content a wcag:GlossaryEntry ;
+    rdfs:label "content"@en ;
+    skos:definition "The glossary meaning of web content. The class of that idea is wcag:WebContent."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-context-sensitive-help a wcag:GlossaryEntry ;
+    rdfs:label "context-sensitive help"@en ;
+    skos:definition "The glossary meaning of context-sensitive help, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-contrast-ratio a wcag:GlossaryEntry ;
+    rdfs:label "contrast ratio"@en ;
+    skos:definition "A comparison of the relative luminance of two colors. The numeric thresholds of the contrast criteria are literals on those criteria."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-correct-reading-sequence a wcag:GlossaryEntry ;
+    rdfs:label "correct reading sequence"@en ;
+    skos:definition "The glossary meaning of correct reading sequence, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-css-pixels a wcag:GlossaryEntry ;
+    rdfs:label "CSS pixel"@en ;
+    skos:definition "The glossary meaning of CSS pixel, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-down-event a wcag:GlossaryEntry ;
+    rdfs:label "down-event"@en ;
+    skos:definition "The glossary meaning of down-event, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-emergency a wcag:GlossaryEntry ;
+    rdfs:label "emergency"@en ;
+    skos:definition "The glossary meaning of emergency, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-essential a wcag:GlossaryEntry ;
+    rdfs:label "essential"@en ;
+    skos:definition "The glossary meaning of essential, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-extended-audio-description a wcag:GlossaryEntry ;
+    rdfs:label "extended audio description"@en ;
+    skos:definition "The glossary meaning of extended audio description, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-flashes a wcag:GlossaryEntry ;
+    rdfs:label "flash"@en ;
+    skos:definition "The glossary meaning of flash, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-functionality a wcag:GlossaryEntry ;
+    rdfs:label "functionality"@en ;
+    skos:definition "The glossary meaning of functionality, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-general-flash-and-red-flash-thresholds a wcag:GlossaryEntry ;
+    rdfs:label "general flash and red flash thresholds"@en ;
+    skos:definition "The glossary meaning of general flash and red flash thresholds, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-human-language-s a wcag:GlossaryEntry ;
+    rdfs:label "human language"@en ;
+    skos:definition "The glossary meaning of human language, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-idioms a wcag:GlossaryEntry ;
+    rdfs:label "idiom"@en ;
+    skos:definition "The glossary meaning of idiom, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-images-of-text a wcag:GlossaryEntry ;
+    rdfs:label "image of text"@en ;
+    skos:definition "The glossary meaning of image of text, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-informative a wcag:GlossaryEntry ;
+    rdfs:label "informative"@en ;
+    skos:definition "The glossary meaning of informative, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-input-error a wcag:GlossaryEntry ;
+    rdfs:label "input error"@en ;
+    skos:definition "The glossary meaning of input error, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-jargon a wcag:GlossaryEntry ;
+    rdfs:label "jargon"@en ;
+    skos:definition "The glossary meaning of jargon, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-keyboard-interface a wcag:GlossaryEntry ;
+    rdfs:label "keyboard interface"@en ;
+    skos:definition "The glossary meaning of keyboard interface, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-keyboard-shortcuts a wcag:GlossaryEntry ;
+    rdfs:label "keyboard shortcut"@en ;
+    skos:definition "The glossary meaning of keyboard shortcut, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-labels a wcag:GlossaryEntry ;
+    rdfs:label "label"@en ;
+    skos:definition "The glossary meaning of label, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-large-scale a wcag:GlossaryEntry ;
+    rdfs:label "large scale"@en ;
+    skos:definition "The glossary meaning of large scale, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-legal-commitments a wcag:GlossaryEntry ;
+    rdfs:label "legal commitments"@en ;
+    skos:definition "The glossary meaning of legal commitments, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-purpose-of-each-link a wcag:GlossaryEntry ;
+    rdfs:label "link purpose"@en ;
+    skos:definition "The glossary meaning of link purpose, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-live a wcag:GlossaryEntry ;
+    rdfs:label "live"@en ;
+    skos:definition "The glossary meaning of live, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-lower-secondary-education-level a wcag:GlossaryEntry ;
+    rdfs:label "lower secondary education level"@en ;
+    skos:definition "An education band the reading-level criterion names. The UNESCO ISCED 1997 tables are cited and are not re-axiomatized here."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-mechanism a wcag:GlossaryEntry ;
+    rdfs:label "mechanism"@en ;
+    skos:definition "The glossary meaning of mechanism, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-media-alternative-for-text a wcag:GlossaryEntry ;
+    rdfs:label "media alternative for text"@en ;
+    skos:definition "The glossary meaning of media alternative for text, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-motion-animation a wcag:GlossaryEntry ;
+    rdfs:label "motion animation"@en ;
+    skos:definition "The glossary meaning of motion animation, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-name a wcag:GlossaryEntry ;
+    rdfs:label "name"@en ;
+    skos:definition "The glossary meaning of name, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-navigated-sequentially a wcag:GlossaryEntry ;
+    rdfs:label "navigated sequentially"@en ;
+    skos:definition "The glossary meaning of navigated sequentially, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-non-text-content a wcag:GlossaryEntry ;
+    rdfs:label "non-text content"@en ;
+    skos:definition "The glossary meaning of non-text content, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-normative a wcag:GlossaryEntry ;
+    rdfs:label "normative"@en ;
+    skos:definition "The glossary meaning of normative, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-on-a-full-screen-window a wcag:GlossaryEntry ;
+    rdfs:label "on a full-screen window"@en ;
+    skos:definition "The glossary meaning of on a full-screen window, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-pause a wcag:GlossaryEntry ;
+    rdfs:label "paused"@en ;
+    skos:definition "The glossary meaning of paused, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-pointer-inputs a wcag:GlossaryEntry ;
+    rdfs:label "pointer input"@en ;
+    skos:definition "The glossary meaning of pointer input, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-prerecorded a wcag:GlossaryEntry ;
+    rdfs:label "prerecorded"@en ;
+    skos:definition "The glossary meaning of prerecorded, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-presentation a wcag:GlossaryEntry ;
+    rdfs:label "presentation"@en ;
+    skos:definition "The glossary meaning of presentation, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-primary-education a wcag:GlossaryEntry ;
+    rdfs:label "primary education level"@en ;
+    skos:definition "An education band the reading-level criterion names. The UNESCO ISCED 1997 tables are cited and are not re-axiomatized here."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-processes a wcag:GlossaryEntry ;
+    rdfs:label "process"@en ;
+    skos:definition "The glossary meaning of a series of user actions. The event of carrying out that series is wcag:UserActivity."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-programmatically-determinable a wcag:GlossaryEntry ;
+    rdfs:label "programmatically determined"@en ;
+    skos:definition "The glossary meaning of programmatically determined, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-programmatically-determined-link-context a wcag:GlossaryEntry ;
+    rdfs:label "programmatically determined link context"@en ;
+    skos:definition "The glossary meaning of programmatically determined link context, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-programmatically-set a wcag:GlossaryEntry ;
+    rdfs:label "programmatically set"@en ;
+    skos:definition "The glossary meaning of programmatically set, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-pure-decoration a wcag:GlossaryEntry ;
+    rdfs:label "pure decoration"@en ;
+    skos:definition "The glossary meaning of pure decoration, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-real-time-events a wcag:GlossaryEntry ;
+    rdfs:label "real-time event"@en ;
+    skos:definition "The glossary meaning of real-time event, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-regions a wcag:GlossaryEntry ;
+    rdfs:label "region"@en ;
+    skos:definition "The glossary meaning of region, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-relationships a wcag:GlossaryEntry ;
+    rdfs:label "relationships"@en ;
+    skos:definition "The glossary meaning of relationships, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-relative-luminance a wcag:GlossaryEntry ;
+    rdfs:label "relative luminance"@en ;
+    skos:definition "The relative brightness of a color point used by the contrast-ratio entry. The sRGB formula is not an OWL class expression."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-relied-upon a wcag:GlossaryEntry ;
+    rdfs:label "relied upon"@en ;
+    skos:definition "The glossary meaning of relied upon, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-role a wcag:GlossaryEntry ;
+    rdfs:label "role"@en ;
+    skos:definition "The glossary meaning of role, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-same-functionality a wcag:GlossaryEntry ;
+    rdfs:label "same functionality"@en ;
+    skos:definition "The glossary meaning of same functionality, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-same-relative-order a wcag:GlossaryEntry ;
+    rdfs:label "same relative order"@en ;
+    skos:definition "The glossary meaning of same relative order, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-satisfies a wcag:GlossaryEntry ;
+    rdfs:label "satisfies a success criterion"@en ;
+    skos:definition "The glossary meaning of satisfies a success criterion, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-section a wcag:GlossaryEntry ;
+    rdfs:label "section"@en ;
+    skos:definition "The glossary meaning of section, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-set-of-web-pages a wcag:GlossaryEntry ;
+    rdfs:label "set of web pages"@en ;
+    skos:definition "The glossary meaning of a set of web pages. The class of that idea is wcag:WebPageSet."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-sign-language a wcag:GlossaryEntry ;
+    rdfs:label "sign language"@en ;
+    skos:definition "The glossary meaning of sign language, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-sign-language-interpretation a wcag:GlossaryEntry ;
+    rdfs:label "sign language interpretation"@en ;
+    skos:definition "The glossary meaning of sign language interpretation, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-single-pointer a wcag:GlossaryEntry ;
+    rdfs:label "single pointer"@en ;
+    skos:definition "The glossary meaning of single pointer, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-specific-sensory-experience a wcag:GlossaryEntry ;
+    rdfs:label "specific sensory experience"@en ;
+    skos:definition "The glossary meaning of specific sensory experience, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-states a wcag:GlossaryEntry ;
+    rdfs:label "state"@en ;
+    skos:definition "The glossary meaning of state, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-status-messages a wcag:GlossaryEntry ;
+    rdfs:label "status message"@en ;
+    skos:definition "The glossary meaning of status message, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-structure a wcag:GlossaryEntry ;
+    rdfs:label "structure"@en ;
+    skos:definition "The glossary meaning of structure, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-style-properties a wcag:GlossaryEntry ;
+    rdfs:label "style property"@en ;
+    skos:definition "The glossary meaning of style property, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-supplementary-content a wcag:GlossaryEntry ;
+    rdfs:label "supplemental content"@en ;
+    skos:definition "The glossary meaning of supplemental content, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-synchronized-media a wcag:GlossaryEntry ;
+    rdfs:label "synchronized media"@en ;
+    skos:definition "The glossary meaning of synchronized media, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-targets a wcag:GlossaryEntry ;
+    rdfs:label "target"@en ;
+    skos:definition "The glossary meaning of target, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-technologies a wcag:GlossaryEntry ;
+    rdfs:label "technology"@en ;
+    skos:definition "The glossary meaning of a technology. The class of that idea is wcag:Technology."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-text a wcag:GlossaryEntry ;
+    rdfs:label "text"@en ;
+    skos:definition "The glossary meaning of text, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-text-alternative a wcag:GlossaryEntry ;
+    rdfs:label "text alternative"@en ;
+    skos:definition "The glossary meaning of text alternative, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-up-event a wcag:GlossaryEntry ;
+    rdfs:label "up-event"@en ;
+    skos:definition "The glossary meaning of up-event, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-used-in-an-unusual-or-restricted-way a wcag:GlossaryEntry ;
+    rdfs:label "used in an unusual or restricted way"@en ;
+    skos:definition "The glossary meaning of used in an unusual or restricted way, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-user-agents a wcag:GlossaryEntry ;
+    rdfs:label "user agent"@en ;
+    skos:definition "The glossary meaning of user agent, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-user-controllable a wcag:GlossaryEntry ;
+    rdfs:label "user-controllable"@en ;
+    skos:definition "The glossary meaning of user-controllable, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-user-interface-components a wcag:GlossaryEntry ;
+    rdfs:label "user interface component"@en ;
+    skos:definition "The glossary meaning of a user interface component. The class of that idea is wcag:UserInterfaceComponent."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-user-inactivity a wcag:GlossaryEntry ;
+    rdfs:label "user inactivity"@en ;
+    skos:definition "The glossary meaning of user inactivity, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-video a wcag:GlossaryEntry ;
+    rdfs:label "video"@en ;
+    skos:definition "The glossary meaning of video, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-video-only a wcag:GlossaryEntry ;
+    rdfs:label "video-only"@en ;
+    skos:definition "The glossary meaning of video-only, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-viewport a wcag:GlossaryEntry ;
+    rdfs:label "viewport"@en ;
+    skos:definition "The glossary meaning of viewport, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-visually-customized a wcag:GlossaryEntry ;
+    rdfs:label "visually customized"@en ;
+    skos:definition "The glossary meaning of visually customized, as used by the success criteria and conformance requirements of this edition."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:entry-web-page-s a wcag:GlossaryEntry ;
+    rdfs:label "web page"@en ;
+    skos:definition "The glossary meaning of a web page. The class of that idea is wcag:WebPage."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:purpose-name a wcag:InputPurpose ;
+    rdfs:label "name"@en ;
+    wcag:purposeToken "name" ;
+    skos:definition "Input purpose identified by the token name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-honorific-prefix a wcag:InputPurpose ;
+    rdfs:label "honorific-prefix"@en ;
+    wcag:purposeToken "honorific-prefix" ;
+    skos:definition "Input purpose identified by the token honorific-prefix in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-given-name a wcag:InputPurpose ;
+    rdfs:label "given-name"@en ;
+    wcag:purposeToken "given-name" ;
+    skos:definition "Input purpose identified by the token given-name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-additional-name a wcag:InputPurpose ;
+    rdfs:label "additional-name"@en ;
+    wcag:purposeToken "additional-name" ;
+    skos:definition "Input purpose identified by the token additional-name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-family-name a wcag:InputPurpose ;
+    rdfs:label "family-name"@en ;
+    wcag:purposeToken "family-name" ;
+    skos:definition "Input purpose identified by the token family-name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-honorific-suffix a wcag:InputPurpose ;
+    rdfs:label "honorific-suffix"@en ;
+    wcag:purposeToken "honorific-suffix" ;
+    skos:definition "Input purpose identified by the token honorific-suffix in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-nickname a wcag:InputPurpose ;
+    rdfs:label "nickname"@en ;
+    wcag:purposeToken "nickname" ;
+    skos:definition "Input purpose identified by the token nickname in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-organization-title a wcag:InputPurpose ;
+    rdfs:label "organization-title"@en ;
+    wcag:purposeToken "organization-title" ;
+    skos:definition "Input purpose identified by the token organization-title in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-username a wcag:InputPurpose ;
+    rdfs:label "username"@en ;
+    wcag:purposeToken "username" ;
+    skos:definition "Input purpose identified by the token username in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-new-password a wcag:InputPurpose ;
+    rdfs:label "new-password"@en ;
+    wcag:purposeToken "new-password" ;
+    skos:definition "Input purpose identified by the token new-password in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-current-password a wcag:InputPurpose ;
+    rdfs:label "current-password"@en ;
+    wcag:purposeToken "current-password" ;
+    skos:definition "Input purpose identified by the token current-password in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-organization a wcag:InputPurpose ;
+    rdfs:label "organization"@en ;
+    wcag:purposeToken "organization" ;
+    skos:definition "Input purpose identified by the token organization in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-street-address a wcag:InputPurpose ;
+    rdfs:label "street-address"@en ;
+    wcag:purposeToken "street-address" ;
+    skos:definition "Input purpose identified by the token street-address in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-address-line1 a wcag:InputPurpose ;
+    rdfs:label "address-line1"@en ;
+    wcag:purposeToken "address-line1" ;
+    skos:definition "Input purpose identified by the token address-line1 in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-address-line2 a wcag:InputPurpose ;
+    rdfs:label "address-line2"@en ;
+    wcag:purposeToken "address-line2" ;
+    skos:definition "Input purpose identified by the token address-line2 in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-address-line3 a wcag:InputPurpose ;
+    rdfs:label "address-line3"@en ;
+    wcag:purposeToken "address-line3" ;
+    skos:definition "Input purpose identified by the token address-line3 in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-address-level4 a wcag:InputPurpose ;
+    rdfs:label "address-level4"@en ;
+    wcag:purposeToken "address-level4" ;
+    skos:definition "Input purpose identified by the token address-level4 in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-address-level3 a wcag:InputPurpose ;
+    rdfs:label "address-level3"@en ;
+    wcag:purposeToken "address-level3" ;
+    skos:definition "Input purpose identified by the token address-level3 in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-address-level2 a wcag:InputPurpose ;
+    rdfs:label "address-level2"@en ;
+    wcag:purposeToken "address-level2" ;
+    skos:definition "Input purpose identified by the token address-level2 in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-address-level1 a wcag:InputPurpose ;
+    rdfs:label "address-level1"@en ;
+    wcag:purposeToken "address-level1" ;
+    skos:definition "Input purpose identified by the token address-level1 in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-country a wcag:InputPurpose ;
+    rdfs:label "country"@en ;
+    wcag:purposeToken "country" ;
+    skos:definition "Input purpose identified by the token country in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-country-name a wcag:InputPurpose ;
+    rdfs:label "country-name"@en ;
+    wcag:purposeToken "country-name" ;
+    skos:definition "Input purpose identified by the token country-name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-postal-code a wcag:InputPurpose ;
+    rdfs:label "postal-code"@en ;
+    wcag:purposeToken "postal-code" ;
+    skos:definition "Input purpose identified by the token postal-code in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-name a wcag:InputPurpose ;
+    rdfs:label "cc-name"@en ;
+    wcag:purposeToken "cc-name" ;
+    skos:definition "Input purpose identified by the token cc-name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-given-name a wcag:InputPurpose ;
+    rdfs:label "cc-given-name"@en ;
+    wcag:purposeToken "cc-given-name" ;
+    skos:definition "Input purpose identified by the token cc-given-name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-additional-name a wcag:InputPurpose ;
+    rdfs:label "cc-additional-name"@en ;
+    wcag:purposeToken "cc-additional-name" ;
+    skos:definition "Input purpose identified by the token cc-additional-name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-family-name a wcag:InputPurpose ;
+    rdfs:label "cc-family-name"@en ;
+    wcag:purposeToken "cc-family-name" ;
+    skos:definition "Input purpose identified by the token cc-family-name in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-number a wcag:InputPurpose ;
+    rdfs:label "cc-number"@en ;
+    wcag:purposeToken "cc-number" ;
+    skos:definition "Input purpose identified by the token cc-number in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-exp a wcag:InputPurpose ;
+    rdfs:label "cc-exp"@en ;
+    wcag:purposeToken "cc-exp" ;
+    skos:definition "Input purpose identified by the token cc-exp in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-exp-month a wcag:InputPurpose ;
+    rdfs:label "cc-exp-month"@en ;
+    wcag:purposeToken "cc-exp-month" ;
+    skos:definition "Input purpose identified by the token cc-exp-month in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-exp-year a wcag:InputPurpose ;
+    rdfs:label "cc-exp-year"@en ;
+    wcag:purposeToken "cc-exp-year" ;
+    skos:definition "Input purpose identified by the token cc-exp-year in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-csc a wcag:InputPurpose ;
+    rdfs:label "cc-csc"@en ;
+    wcag:purposeToken "cc-csc" ;
+    skos:definition "Input purpose identified by the token cc-csc in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-cc-type a wcag:InputPurpose ;
+    rdfs:label "cc-type"@en ;
+    wcag:purposeToken "cc-type" ;
+    skos:definition "Input purpose identified by the token cc-type in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-transaction-currency a wcag:InputPurpose ;
+    rdfs:label "transaction-currency"@en ;
+    wcag:purposeToken "transaction-currency" ;
+    skos:definition "Input purpose identified by the token transaction-currency in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-transaction-amount a wcag:InputPurpose ;
+    rdfs:label "transaction-amount"@en ;
+    wcag:purposeToken "transaction-amount" ;
+    skos:definition "Input purpose identified by the token transaction-amount in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-language a wcag:InputPurpose ;
+    rdfs:label "language"@en ;
+    wcag:purposeToken "language" ;
+    skos:definition "Input purpose identified by the token language in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-bday a wcag:InputPurpose ;
+    rdfs:label "bday"@en ;
+    wcag:purposeToken "bday" ;
+    skos:definition "Input purpose identified by the token bday in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-bday-day a wcag:InputPurpose ;
+    rdfs:label "bday-day"@en ;
+    wcag:purposeToken "bday-day" ;
+    skos:definition "Input purpose identified by the token bday-day in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-bday-month a wcag:InputPurpose ;
+    rdfs:label "bday-month"@en ;
+    wcag:purposeToken "bday-month" ;
+    skos:definition "Input purpose identified by the token bday-month in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-bday-year a wcag:InputPurpose ;
+    rdfs:label "bday-year"@en ;
+    wcag:purposeToken "bday-year" ;
+    skos:definition "Input purpose identified by the token bday-year in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-sex a wcag:InputPurpose ;
+    rdfs:label "sex"@en ;
+    wcag:purposeToken "sex" ;
+    skos:definition "Input purpose identified by the token sex in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-url a wcag:InputPurpose ;
+    rdfs:label "url"@en ;
+    wcag:purposeToken "url" ;
+    skos:definition "Input purpose identified by the token url in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-photo a wcag:InputPurpose ;
+    rdfs:label "photo"@en ;
+    wcag:purposeToken "photo" ;
+    skos:definition "Input purpose identified by the token photo in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-tel a wcag:InputPurpose ;
+    rdfs:label "tel"@en ;
+    wcag:purposeToken "tel" ;
+    skos:definition "Input purpose identified by the token tel in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-tel-country-code a wcag:InputPurpose ;
+    rdfs:label "tel-country-code"@en ;
+    wcag:purposeToken "tel-country-code" ;
+    skos:definition "Input purpose identified by the token tel-country-code in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-tel-national a wcag:InputPurpose ;
+    rdfs:label "tel-national"@en ;
+    wcag:purposeToken "tel-national" ;
+    skos:definition "Input purpose identified by the token tel-national in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-tel-area-code a wcag:InputPurpose ;
+    rdfs:label "tel-area-code"@en ;
+    wcag:purposeToken "tel-area-code" ;
+    skos:definition "Input purpose identified by the token tel-area-code in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-tel-local a wcag:InputPurpose ;
+    rdfs:label "tel-local"@en ;
+    wcag:purposeToken "tel-local" ;
+    skos:definition "Input purpose identified by the token tel-local in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-tel-local-prefix a wcag:InputPurpose ;
+    rdfs:label "tel-local-prefix"@en ;
+    wcag:purposeToken "tel-local-prefix" ;
+    skos:definition "Input purpose identified by the token tel-local-prefix in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-tel-local-suffix a wcag:InputPurpose ;
+    rdfs:label "tel-local-suffix"@en ;
+    wcag:purposeToken "tel-local-suffix" ;
+    skos:definition "Input purpose identified by the token tel-local-suffix in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-tel-extension a wcag:InputPurpose ;
+    rdfs:label "tel-extension"@en ;
+    wcag:purposeToken "tel-extension" ;
+    skos:definition "Input purpose identified by the token tel-extension in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-email a wcag:InputPurpose ;
+    rdfs:label "email"@en ;
+    wcag:purposeToken "email" ;
+    skos:definition "Input purpose identified by the token email in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .
+
+wcag:purpose-impp a wcag:InputPurpose ;
+    rdfs:label "impp"@en ;
+    wcag:purposeToken "impp" ;
+    skos:definition "Input purpose identified by the token impp in this edition."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" .

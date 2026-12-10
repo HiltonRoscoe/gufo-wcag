@@ -1,0 +1,77 @@
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#conformance-cq> a owl:Ontology ;
+    dc:title "gUFO-WCAG 2.1 conformance competency questions"@en ;
+    rdfs:comment "Positive entailments and negatives that are an inconsistency or an asserted disjoint. A level AA page that fails a level A criterion is inconsistent. A web page is disjoint with a success criterion."@en .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#cq-recommendation> a cq:Question ;
+    cq:id "recommendation-individual" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX wcag: <https://hiltonroscoe.com/ns/gufo/wcag#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { wcag:wcag21 a markup:Recommendation }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#cq-defines> a cq:Question ;
+    cq:id "recommendation-defines-language" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX wcag: <https://hiltonroscoe.com/ns/gufo/wcag#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { wcag:wcag21 markup:defines wcag:wcagLanguage }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#cq-aa-includes-a> a cq:Question ;
+    cq:id "aa-includes-a" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX wcag: <https://hiltonroscoe.com/ns/gufo/wcag#>
+        ASK { wcag:levelAA wcag:includesLevel wcag:levelA }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#cq-sc-level> a cq:Question ;
+    cq:id "non-text-content-level-a" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX wcag: <https://hiltonroscoe.com/ns/gufo/wcag#>
+        ASK { wcag:sc-x1-1-1-non-text-content wcag:atLevel wcag:levelA }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#cq-sample-page> a cq:Question ;
+    cq:id "sample-page-level-a" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX wcag: <https://hiltonroscoe.com/ns/gufo/wcag#>
+        ASK { wcag:samplePage a wcag:LevelAConformant }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#cq-disjoint-page> a cq:Question ;
+    cq:id "page-disjoint-criterion" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left <https://hiltonroscoe.com/ns/gufo/wcag#WebContent> ;
+    cq:right <https://hiltonroscoe.com/ns/gufo/wcag#SuccessCriterion> .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#cq-aa-failure> a cq:Question ;
+    cq:id "aa-cannot-fail-level-a" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+        wcag:probePage a wcag:LevelAAConformant , wcag:FailsSomeLevelACriterion .
+        """ .

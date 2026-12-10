@@ -1,0 +1,41 @@
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#conformance-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/wcag#conformance> ,
+                <http://purl.org/nemo/gufo#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-WCAG 2.1 conformance examples"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """One recommendation, one language, one level A page, and one claim. The negative probe is a competency question, not this file."""@en .
+
+dcterms:license a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+
+wcag:wcag21 a markup:Recommendation , markup:HostSpecification ;
+    rdfs:label "WCAG 2.1"@en ;
+    skos:definition "The W3C Recommendation of 6 May 2025 that states this conformance model."@en ;
+    markup:defines wcag:wcagLanguage ;
+    cov:clauseNumber "title" .
+
+wcag:wcagLanguage a wcag:WcagLanguage ;
+    rdfs:label "WCAG 2.1 language"@en .
+
+wcag:samplePage a wcag:WebPage , wcag:LevelAConformant ;
+    rdfs:label "sample page at level A"@en ;
+    rdfs:comment "Example only. It shows a page can be level A conformant without being asserted at level AA."@en .
+
+wcag:sampleClaim a wcag:ConformanceClaim ;
+    rdfs:label "sample level A claim"@en ;
+    wcag:claimsLevel wcag:levelA ;
+    wcag:claimsAbout wcag:samplePage .

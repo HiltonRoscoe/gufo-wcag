@@ -1,0 +1,640 @@
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#coverage> a owl:Ontology ;
+    dc:title "gUFO-WCAG 2.1 clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Not part of the reasoned ontology."@en .
+
+
+wcag:coverage-abstract a cov:ClauseCoverage ;
+    cov:clauseNumber "abstract" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies the abstract as introductory material. It names the recommendation and states no success criterion."@en .
+
+wcag:coverage-sotd a cov:ClauseCoverage ;
+    cov:clauseNumber "sotd" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this W3C status block as introductory material. It records publication process, not a success criterion."@en .
+
+wcag:coverage-table-of-contents a cov:ClauseCoverage ;
+    cov:clauseNumber "table-of-contents" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is a list of heading links. Section 5.1 does not give a contents list the force of a conformance requirement."@en .
+
+wcag:coverage-background-on-wcag-2-0 a cov:ClauseCoverage ;
+    cov:clauseNumber "background-on-wcag-2-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this background as introductory. It explains why the guidelines exist and states no success criterion."@en .
+
+wcag:coverage-wcag-2-layers-of-guidance-0 a cov:ClauseCoverage ;
+    cov:clauseNumber "wcag-2-layers-of-guidance-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this overview of principles, guidelines, and criteria as introductory. The layers themselves are encoded as classes."@en .
+
+wcag:coverage-wcag-2-1-supporting-documents-0 a cov:ClauseCoverage ;
+    cov:clauseNumber "wcag-2-1-supporting-documents-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this pointer to techniques and understanding documents as introductory. Those documents are not this recommendation."@en .
+
+wcag:coverage-requirements-for-wcag-2-1-0 a cov:ClauseCoverage ;
+    cov:clauseNumber "requirements-for-wcag-2-1-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this working-group design note as introductory. It does not add a requirement that a conformance claim depends on."@en .
+
+wcag:coverage-new-features-in-wcag-2-1-0 a cov:ClauseCoverage ;
+    cov:clauseNumber "new-features-in-wcag-2-1-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this feature list as introductory. Each added criterion is encoded under its own success-criterion section."@en .
+
+wcag:coverage-numbering-in-wcag-2-1-0 a cov:ClauseCoverage ;
+    cov:clauseNumber "numbering-in-wcag-2-1-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this numbering note as introductory. It explains identifiers and states no success criterion."@en .
+
+wcag:coverage-conformance-to-wcag-2-1-0 a cov:ClauseCoverage ;
+    cov:clauseNumber "conformance-to-wcag-2-1-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this introductory note as not itself a conformance requirement. The level relation is encoded on wcag:req-level in section 5."@en .
+
+wcag:coverage-later-versions-of-accessibility-guidelines-0 a cov:ClauseCoverage ;
+    cov:clauseNumber "later-versions-of-accessibility-guidelines-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies this forward-looking note as introductory. It names a possible later WCAG 2.2 and does not state a 2.1 success criterion."@en .
+
+wcag:coverage-x1-perceivable a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-perceivable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:p-x1-perceivable .
+
+wcag:coverage-x1-1-text-alternatives a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-1-text-alternatives" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x1-1-text-alternatives .
+
+wcag:coverage-x1-1-1-non-text-content a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-1-1-non-text-content" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-1-1-non-text-content .
+
+wcag:coverage-x1-2-time-based-media a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-time-based-media" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x1-2-time-based-media .
+
+wcag:coverage-x1-2-1-audio-only-and-video-only-prerecorded a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-1-audio-only-and-video-only-prerecorded" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-1-audio-only-and-video-only-prerecorded .
+
+wcag:coverage-x1-2-2-captions-prerecorded a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-2-captions-prerecorded" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-2-captions-prerecorded .
+
+wcag:coverage-x1-2-3-audio-description-or-media-alternative-prerecorded a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-3-audio-description-or-media-alternative-prerecorded" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-3-audio-description-or-media-alternative-prerecorded .
+
+wcag:coverage-x1-2-4-captions-live a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-4-captions-live" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-4-captions-live .
+
+wcag:coverage-x1-2-5-audio-description-prerecorded a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-5-audio-description-prerecorded" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-5-audio-description-prerecorded .
+
+wcag:coverage-x1-2-6-sign-language-prerecorded a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-6-sign-language-prerecorded" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-6-sign-language-prerecorded .
+
+wcag:coverage-x1-2-7-extended-audio-description-prerecorded a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-7-extended-audio-description-prerecorded" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-7-extended-audio-description-prerecorded .
+
+wcag:coverage-x1-2-8-media-alternative-prerecorded a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-8-media-alternative-prerecorded" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-8-media-alternative-prerecorded .
+
+wcag:coverage-x1-2-9-audio-only-live a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-9-audio-only-live" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-2-9-audio-only-live .
+
+wcag:coverage-x1-3-adaptable a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-3-adaptable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x1-3-adaptable .
+
+wcag:coverage-x1-3-1-info-and-relationships a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-3-1-info-and-relationships" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-3-1-info-and-relationships .
+
+wcag:coverage-x1-3-2-meaningful-sequence a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-3-2-meaningful-sequence" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-3-2-meaningful-sequence .
+
+wcag:coverage-x1-3-3-sensory-characteristics a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-3-3-sensory-characteristics" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-3-3-sensory-characteristics .
+
+wcag:coverage-x1-3-4-orientation a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-3-4-orientation" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-3-4-orientation .
+
+wcag:coverage-x1-3-5-identify-input-purpose a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-3-5-identify-input-purpose" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-3-5-identify-input-purpose .
+
+wcag:coverage-x1-3-6-identify-purpose a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-3-6-identify-purpose" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-3-6-identify-purpose .
+
+wcag:coverage-x1-4-distinguishable a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-distinguishable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x1-4-distinguishable .
+
+wcag:coverage-x1-4-1-use-of-color a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-1-use-of-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-1-use-of-color .
+
+wcag:coverage-x1-4-2-audio-control a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-2-audio-control" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-2-audio-control .
+
+wcag:coverage-x1-4-3-contrast-minimum a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-3-contrast-minimum" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-3-contrast-minimum .
+
+wcag:coverage-x1-4-4-resize-text a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-4-resize-text" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-4-resize-text .
+
+wcag:coverage-x1-4-5-images-of-text a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-5-images-of-text" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-5-images-of-text .
+
+wcag:coverage-x1-4-6-contrast-enhanced a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-6-contrast-enhanced" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-6-contrast-enhanced .
+
+wcag:coverage-x1-4-7-low-or-no-background-audio a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-7-low-or-no-background-audio" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-7-low-or-no-background-audio .
+
+wcag:coverage-x1-4-8-visual-presentation a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-8-visual-presentation" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-8-visual-presentation .
+
+wcag:coverage-x1-4-9-images-of-text-no-exception a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-9-images-of-text-no-exception" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-9-images-of-text-no-exception .
+
+wcag:coverage-x1-4-10-reflow a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-10-reflow" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-10-reflow .
+
+wcag:coverage-x1-4-11-non-text-contrast a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-11-non-text-contrast" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-11-non-text-contrast .
+
+wcag:coverage-x1-4-12-text-spacing a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-12-text-spacing" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-12-text-spacing .
+
+wcag:coverage-x1-4-13-content-on-hover-or-focus a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x1-4-13-content-on-hover-or-focus .
+
+wcag:coverage-x2-operable a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-operable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:p-x2-operable .
+
+wcag:coverage-x2-1-keyboard-accessible a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-1-keyboard-accessible" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x2-1-keyboard-accessible .
+
+wcag:coverage-x2-1-1-keyboard a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-1-1-keyboard" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-1-1-keyboard .
+
+wcag:coverage-x2-1-2-no-keyboard-trap a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-1-2-no-keyboard-trap" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-1-2-no-keyboard-trap .
+
+wcag:coverage-x2-1-3-keyboard-no-exception a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-1-3-keyboard-no-exception" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-1-3-keyboard-no-exception .
+
+wcag:coverage-x2-1-4-character-key-shortcuts a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-1-4-character-key-shortcuts" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-1-4-character-key-shortcuts .
+
+wcag:coverage-x2-2-enough-time a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-2-enough-time" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x2-2-enough-time .
+
+wcag:coverage-x2-2-1-timing-adjustable a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-2-1-timing-adjustable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-2-1-timing-adjustable .
+
+wcag:coverage-x2-2-2-pause-stop-hide a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-2-2-pause-stop-hide" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-2-2-pause-stop-hide .
+
+wcag:coverage-x2-2-3-no-timing a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-2-3-no-timing" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-2-3-no-timing .
+
+wcag:coverage-x2-2-4-interruptions a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-2-4-interruptions" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-2-4-interruptions .
+
+wcag:coverage-x2-2-5-re-authenticating a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-2-5-re-authenticating" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-2-5-re-authenticating .
+
+wcag:coverage-x2-2-6-timeouts a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-2-6-timeouts" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-2-6-timeouts .
+
+wcag:coverage-x2-3-seizures-and-physical-reactions a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-3-seizures-and-physical-reactions" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x2-3-seizures-and-physical-reactions .
+
+wcag:coverage-x2-3-1-three-flashes-or-below-threshold a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-3-1-three-flashes-or-below-threshold" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-3-1-three-flashes-or-below-threshold .
+
+wcag:coverage-x2-3-2-three-flashes a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-3-2-three-flashes" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-3-2-three-flashes .
+
+wcag:coverage-x2-3-3-animation-from-interactions a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-3-3-animation-from-interactions" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-3-3-animation-from-interactions .
+
+wcag:coverage-x2-4-navigable a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-navigable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x2-4-navigable .
+
+wcag:coverage-x2-4-1-bypass-blocks a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-1-bypass-blocks" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-1-bypass-blocks .
+
+wcag:coverage-x2-4-2-page-titled a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-2-page-titled" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-2-page-titled .
+
+wcag:coverage-x2-4-3-focus-order a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-3-focus-order" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-3-focus-order .
+
+wcag:coverage-x2-4-4-link-purpose-in-context a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-4-link-purpose-in-context" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-4-link-purpose-in-context .
+
+wcag:coverage-x2-4-5-multiple-ways a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-5-multiple-ways" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-5-multiple-ways .
+
+wcag:coverage-x2-4-6-headings-and-labels a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-6-headings-and-labels" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-6-headings-and-labels .
+
+wcag:coverage-x2-4-7-focus-visible a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-7-focus-visible" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-7-focus-visible .
+
+wcag:coverage-x2-4-8-location a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-8-location" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-8-location .
+
+wcag:coverage-x2-4-9-link-purpose-link-only a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-9-link-purpose-link-only" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-9-link-purpose-link-only .
+
+wcag:coverage-x2-4-10-section-headings a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-4-10-section-headings" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-4-10-section-headings .
+
+wcag:coverage-x2-5-input-modalities a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-5-input-modalities" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x2-5-input-modalities .
+
+wcag:coverage-x2-5-1-pointer-gestures a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-5-1-pointer-gestures" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-5-1-pointer-gestures .
+
+wcag:coverage-x2-5-2-pointer-cancellation a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-5-2-pointer-cancellation" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-5-2-pointer-cancellation .
+
+wcag:coverage-x2-5-3-label-in-name a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-5-3-label-in-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-5-3-label-in-name .
+
+wcag:coverage-x2-5-4-motion-actuation a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-5-4-motion-actuation" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-5-4-motion-actuation .
+
+wcag:coverage-x2-5-5-target-size a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-5-5-target-size" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-5-5-target-size .
+
+wcag:coverage-x2-5-6-concurrent-input-mechanisms a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-5-6-concurrent-input-mechanisms" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x2-5-6-concurrent-input-mechanisms .
+
+wcag:coverage-x3-understandable a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-understandable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:p-x3-understandable .
+
+wcag:coverage-x3-1-readable a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-1-readable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x3-1-readable .
+
+wcag:coverage-x3-1-1-language-of-page a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-1-1-language-of-page" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-1-1-language-of-page .
+
+wcag:coverage-x3-1-2-language-of-parts a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-1-2-language-of-parts" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-1-2-language-of-parts .
+
+wcag:coverage-x3-1-3-unusual-words a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-1-3-unusual-words" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-1-3-unusual-words .
+
+wcag:coverage-x3-1-4-abbreviations a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-1-4-abbreviations" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-1-4-abbreviations .
+
+wcag:coverage-x3-1-5-reading-level a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-1-5-reading-level" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-1-5-reading-level .
+
+wcag:coverage-x3-1-6-pronunciation a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-1-6-pronunciation" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-1-6-pronunciation .
+
+wcag:coverage-x3-2-predictable a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-2-predictable" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x3-2-predictable .
+
+wcag:coverage-x3-2-1-on-focus a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-2-1-on-focus" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-2-1-on-focus .
+
+wcag:coverage-x3-2-2-on-input a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-2-2-on-input" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-2-2-on-input .
+
+wcag:coverage-x3-2-3-consistent-navigation a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-2-3-consistent-navigation" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-2-3-consistent-navigation .
+
+wcag:coverage-x3-2-4-consistent-identification a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-2-4-consistent-identification" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-2-4-consistent-identification .
+
+wcag:coverage-x3-2-5-change-on-request a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-2-5-change-on-request" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-2-5-change-on-request .
+
+wcag:coverage-x3-3-input-assistance a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-3-input-assistance" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x3-3-input-assistance .
+
+wcag:coverage-x3-3-1-error-identification a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-3-1-error-identification" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-3-1-error-identification .
+
+wcag:coverage-x3-3-2-labels-or-instructions a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-3-2-labels-or-instructions" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-3-2-labels-or-instructions .
+
+wcag:coverage-x3-3-3-error-suggestion a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-3-3-error-suggestion" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-3-3-error-suggestion .
+
+wcag:coverage-x3-3-4-error-prevention-legal-financial-data a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-3-4-error-prevention-legal-financial-data" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-3-4-error-prevention-legal-financial-data .
+
+wcag:coverage-x3-3-5-help a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-3-5-help" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-3-5-help .
+
+wcag:coverage-x3-3-6-error-prevention-all a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-3-6-error-prevention-all" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x3-3-6-error-prevention-all .
+
+wcag:coverage-x4-robust a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-robust" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:p-x4-robust .
+
+wcag:coverage-x4-1-compatible a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-1-compatible" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:g-x4-1-compatible .
+
+wcag:coverage-x4-1-1-parsing a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-1-1-parsing" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x4-1-1-parsing .
+
+wcag:coverage-x4-1-2-name-role-value a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-1-2-name-role-value" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x4-1-2-name-role-value .
+
+wcag:coverage-x4-1-3-status-messages a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-1-3-status-messages" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:sc-x4-1-3-status-messages .
+
+wcag:coverage-x5-conformance a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-conformance" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-conformance .
+
+wcag:coverage-x5-1-interpreting-normative-requirements a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-1-interpreting-normative-requirements" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-interpreting .
+
+wcag:coverage-x5-2-conformance-requirements a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-conformance-requirements" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-set .
+
+wcag:coverage-x5-2-1-conformance-level a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-1-conformance-level" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-level .
+
+wcag:coverage-x5-2-2-full-pages a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-2-full-pages" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-full-pages .
+
+wcag:coverage-x5-2-3-complete-processes a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-3-complete-processes" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-complete-processes .
+
+wcag:coverage-x5-2-4-only-accessibility-supported-ways-of-using-technologies a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-4-only-accessibility-supported-ways-of-using-technologies" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-accessibility-supported .
+
+wcag:coverage-x5-2-5-non-interference a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-5-non-interference" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-non-interference .
+
+wcag:coverage-x5-3-conformance-claims-optional a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-conformance-claims-optional" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-claims-optional .
+
+wcag:coverage-x5-3-1-required-components-of-a-conformance-claim a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-1-required-components-of-a-conformance-claim" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-claim-required-parts .
+
+wcag:coverage-x5-3-2-optional-components-of-a-conformance-claim a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-2-optional-components-of-a-conformance-claim" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-claim-optional-parts .
+
+wcag:coverage-x5-4-statement-of-partial-conformance-third-party-content a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-4-statement-of-partial-conformance-third-party-content" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-partial-third-party .
+
+wcag:coverage-x5-5-statement-of-partial-conformance-language a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-5-statement-of-partial-conformance-language" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:req-partial-language .
+
+wcag:coverage-x6-glossary a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-glossary" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:GlossaryEntry .
+
+wcag:coverage-x7-input-purposes-for-user-interface-components a cov:ClauseCoverage ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" ;
+    cov:status "encoded" ;
+    cov:addressedBy wcag:InputPurpose .
+
+wcag:coverage-a-change-log a cov:ClauseCoverage ;
+    cov:clauseNumber "a-change-log" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies appendices as not creating a conformance requirement. This appendix lists editorial history."@en .
+
+wcag:coverage-b-1-participants-of-the-ag-wg-active-in-the-development-of-this-document a cov:ClauseCoverage ;
+    cov:clauseNumber "b-1-participants-of-the-ag-wg-active-in-the-development-of-this-document" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies appendices as not creating a conformance requirement. This appendix names working-group participants."@en .
+
+wcag:coverage-b-2-other-previously-active-wcag-wg-participants-and-other-contributors-to-wcag-2-0-wcag-2-1-or-supporting-resources a cov:ClauseCoverage ;
+    cov:clauseNumber "b-2-other-previously-active-wcag-wg-participants-and-other-contributors-to-wcag-2-0-wcag-2-1-or-supporting-resources" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies appendices as not creating a conformance requirement. This appendix names earlier contributors."@en .
+
+wcag:coverage-b-3-enabling-funders a cov:ClauseCoverage ;
+    cov:clauseNumber "b-3-enabling-funders" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 5.1 classifies appendices as not creating a conformance requirement. This appendix names funders."@en .
+
+wcag:coverage-c-1-informative-references a cov:ClauseCoverage ;
+    cov:clauseNumber "c-1-informative-references" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The recommendation titles this appendix informative. Section 5.1 says that appendix does not create a conformance requirement. Each named document is a citation record in ontology/references.ttl."@en .

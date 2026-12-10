@@ -1,0 +1,6 @@
+{
+  "title": "WCAG 2.1",
+  "modules": {
+    "foundational": "foundational.ttl"
+  }
+}

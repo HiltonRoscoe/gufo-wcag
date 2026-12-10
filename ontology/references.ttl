@@ -1,0 +1,90 @@
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+# Citation-record module. Imports the citation vocabulary.
+# A reasoned spine does not import this vocabulary.
+# The three predicates are the citation IRIs, not a wcag: copy.
+# This module does not owl:imports a cited ontology.
+
+<https://hiltonroscoe.com/ns/gufo/wcag#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ,
+                <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-WCAG 2.1 citation records"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment "Edition strings for the rows in docs/clause-map.md. The properties are declared here so the file is OWL 2 DL without a fetched import. The import names the shared vocabulary."@en .
+
+dcterms:license a owl:AnnotationProperty .
+cit:citedEdition a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+cit:modeledEdition a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:range xsd:string .
+cit:modeledBy a owl:ObjectProperty .
+
+<https://hiltonroscoe.com/ns/gufo/css#> a owl:NamedIndividual ;
+    cit:modeledEdition "Cascading Style Sheets Level 2 Revision 1 (CSS 2.1), W3C Recommendation 07 June 2011" .
+<https://hiltonroscoe.com/ns/gufo/html#> a owl:NamedIndividual ;
+    cit:modeledEdition "HTML5, W3C Recommendation, 28 October 2014" .
+
+wcag:refCssValues a markup:ReferencedPublication ;
+    rdfs:label "CSS Values and Units Module Level 3"@en ;
+    cit:citedEdition "CSS Values and Units Module Level 3, CRD, 22 March 2024" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/css#> ;
+    rdfs:comment "T2. The cited CRD is not CSS 2.1. Not an import. Not a subclass. No alignsWith."@en .
+
+wcag:refHtml a markup:ReferencedPublication ;
+    rdfs:label "HTML Standard"@en ;
+    cit:citedEdition "HTML Standard, Living Standard, undated" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/html#> ;
+    rdfs:comment "T2. The living standard is not HTML5, 28 October 2014. Not an import. wcag:WebPage is not a subclass of an HTML document. No alignsWith."@en .
+
+wcag:refIso9241 a markup:ReferencedPublication ;
+    rdfs:label "ISO 9241-391"@en ;
+    cit:citedEdition "ISO 9241-391, ergonomics of human-system interaction, photosensitive-seizure test methods, undated bibliographic entry" ;
+    rdfs:comment "T4. No ontology. Not an import. Flash-threshold tables are not declared in this namespace."@en .
+
+wcag:refPointerEvents a markup:ReferencedPublication ;
+    rdfs:label "Pointer Events"@en ;
+    cit:citedEdition "Pointer Events, W3C Recommendation 4 April 2019" ;
+    rdfs:comment "T4. No ontology. The citation graph stored a 2026 working draft for the undated TR URL. This edition's bibliography names 4 April 2019. Not an import."@en .
+
+wcag:refRfc2119 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2119"@en ;
+    cit:citedEdition "RFC 2119, March 1997" ;
+    rdfs:comment "T4. No ontology. Section 5.1 uses the keyword meanings. Not an import."@en .
+
+wcag:refSrgb a markup:ReferencedPublication ;
+    rdfs:label "sRGB"@en ;
+    cit:citedEdition "IEC sRGB, bibliographic URL https://webstore.iec.ch/publication/6169" ;
+    rdfs:comment "T4. No ontology. The sRGB arithmetic is not an OWL class expression. Not an import."@en .
+
+wcag:refUaag a markup:ReferencedPublication ;
+    rdfs:label "UAAG 1.0"@en ;
+    cit:citedEdition "User Agent Accessibility Guidelines 1.0, W3C Recommendation 17 December 2002" ;
+    rdfs:comment "T4. Family member. No ontology. A user-agent checkpoint is not a success criterion. Not an import."@en .
+
+wcag:refUnesco a markup:ReferencedPublication ;
+    rdfs:label "UNESCO ISCED 1997"@en ;
+    cit:citedEdition "UNESCO International Standard Classification of Education, 1997" ;
+    rdfs:comment "T4. No ontology. Education-band tables are not declared in this namespace. Not an import."@en .
+
+wcag:refWcag10 a markup:ReferencedPublication ;
+    rdfs:label "WCAG 1.0"@en ;
+    cit:citedEdition "Web Content Accessibility Guidelines 1.0, W3C Proposed Recommendation 5 May 1999" ;
+    rdfs:comment "T4. No ontology. A priority checkpoint is not a WCAG 2 level. Not an import. Not a subclass."@en .
+
+wcag:refWcag20 a markup:ReferencedPublication ;
+    rdfs:label "WCAG 2.0"@en ;
+    cit:citedEdition "Web Content Accessibility Guidelines 2.0, W3C Recommendation 11 December 2008" ;
+    rdfs:comment "T4. Family member. No separate ontology. This recommendation restates those criteria. Not an import."@en .
+
+wcag:refWcag22 a markup:ReferencedPublication ;
+    rdfs:label "WCAG 2.2"@en ;
+    cit:citedEdition "WCAG 2.2, named in the introduction as a possible later interim version, with no dated bibliographic entry" ;
+    rdfs:comment "T4. Not the modeled edition. Criteria of that later version are not declared here. Not an import."@en .

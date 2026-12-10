@@ -1,0 +1,26 @@
+machine KeyboardRelease /* Abstract machine for clause 2.1.2. Keyboard focus that can arrive at a component can also leave it. */
+
+sees WcagKeyboardRelease
+
+variables
+  phase /* Current keyboard-focus phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ held
+  end
+
+  event moveFocusAway /* Focus leaves the component through a keyboard interface. */
+  any component
+  where
+  @grd_phase phase=held
+  @grd_component component∈Component
+  then
+  @act_phase phase ≔ released
+  end
+
+end

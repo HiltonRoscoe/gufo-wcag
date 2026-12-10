@@ -1,0 +1,26 @@
+machine HoverRemain /* Abstract machine for the hoverable passage of clause 1.4.13. Pointer movement onto triggered content leaves that content in place. */
+
+sees WcagHoverRemain
+
+variables
+  phase /* Current hover phase of the additional content. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ triggered
+  end
+
+  event movePointer /* The pointer moves onto additional content that hover has already shown. */
+  any content
+  where
+  @grd_phase phase=triggered
+  @grd_content content∈Content
+  then
+  @act_phase phase ≔ remaining
+  end
+
+end

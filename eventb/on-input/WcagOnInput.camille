@@ -1,0 +1,18 @@
+context WcagOnInput /* Shallow carriers for clause 3.2.2. Component is wcag:UserInterfaceComponent. Notice and Phase are machine state and are not gUFO classes. The module does not import this file. */
+
+sets
+  Component /* Individuals of wcag:UserInterfaceComponent. The component stays distinct from a change of context. */
+  Notice /* advised or unadvised. Not an OWL class and not an enumeration of one. */
+  Phase /* open or steady. Not an OWL class. */
+
+constants
+  open
+  steady
+  advised
+  unadvised
+
+axioms
+  @phases partition(Phase,{open},{steady}) /* The two phases are distinct and exhaust Phase. */
+  @notices partition(Notice,{advised},{unadvised}) /* Advice is machine state. The edition does not make it a class. */
+
+end

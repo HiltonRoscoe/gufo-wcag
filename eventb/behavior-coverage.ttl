@@ -1,0 +1,1192 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+
+# Sentences of WCAG 2.1 considered for Rodin.
+# Not part of the reasoned ontology. No reasoned module imports this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+# The vocabulary is the ontology in HiltonRoscoe/gufo-eventb-coverage.
+
+<https://hiltonroscoe.com/ns/gufo/wcag#eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "WCAG 2.1 Event-B coverage"@en ;
+    rdfs:comment "Sentences of WCAG 2.1 considered for Rodin. Developments are the directories under eventb/."@en .
+
+wcag:EventB-abstract a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "abstract" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause abstract. The abstract names the recommendation and the people it aims to help. It states no event and no after-state."@en ;
+    rdfs:label "abstract"@en .
+
+wcag:EventB-sotd a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "sotd" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause sotd. The status block records publication, errata, and how to comment. It states no event and no after-state."@en ;
+    rdfs:label "sotd"@en .
+
+wcag:EventB-toc a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "table-of-contents" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:rationale "event: none; carrier: none; class: Shape; claim: order contents. Clause table-of-contents. The contents list orders heading links that are present together. The shape is not a phase."@en ;
+    rdfs:label "toc"@en .
+
+wcag:EventB-background a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "background-on-wcag-2-0" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause background-on-wcag-2-0. The background explains why the guidelines exist and which disabilities they address. It states no event and no after-state."@en ;
+    rdfs:label "background"@en .
+
+wcag:EventB-layers a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "wcag-2-layers-of-guidance-0" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Principle ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Principle; class: Classification; claim: disjoint Principle Guideline SuccessCriterion. Clause wcag-2-layers-of-guidance-0. Principles, guidelines, and success criteria are three distinct layers of this recommendation. Techniques and documented failures are supporting documents, not a fourth requirement class here."@en ;
+    rdfs:label "layers"@en .
+
+wcag:EventB-supporting a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "wcag-2-1-supporting-documents-0" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause wcag-2-1-supporting-documents-0. How to Meet and the Understanding documents are other documents. This clause states no event and no after-state of this recommendation."@en ;
+    rdfs:label "supporting"@en .
+
+wcag:EventB-requirements-note a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "requirements-for-wcag-2-1-0" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause requirements-for-wcag-2-1-0. The working-group requirements constrain what a dot-release may add. They name no single after-state of a content event."@en ;
+    rdfs:label "requirements-note"@en .
+
+wcag:EventB-new-features a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "new-features-in-wcag-2-1-0" ;
+    ebcov:clauseNumber "conformance-to-wcag-2-1-0" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:SuccessCriterion ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#SuccessCriterion; class: Classification; claim: functional introducedInEdition. Clause new-features-in-wcag-2-1-0, conformance-to-wcag-2-1-0. WCAG 2.1 adds success criteria and still includes the WCAG 2.0 requirements, so a 2.1 conformance also meets a 2.0 conformance. The list of new numbers is the criteria already read under their own clauses. The introductory conformance note cites section 5 and adds no separate after-state."@en ;
+    rdfs:label "new-features"@en .
+
+wcag:EventB-numbering a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "numbering-in-wcag-2-1-0" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:SuccessCriterion ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#SuccessCriterion; class: Shape; claim: order criteria. Clause numbering-in-wcag-2-1-0. New criteria are appended within their guideline, and that order does not encode the conformance level. The shape is not a phase. The level marker remains the closed enumeration A, AA, and AAA."@en ;
+    rdfs:label "numbering"@en .
+
+wcag:EventB-later a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "later-versions-of-accessibility-guidelines-0" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause later-versions-of-accessibility-guidelines-0. A later, restructured set of guidelines is expected and is not given a single result. The clause names authoring, user agents, and authoring tools as roles of that future work and chooses none of them."@en ;
+    rdfs:label "later"@en .
+
+wcag:EventB-p1 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-perceivable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Principle ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Principle; class: Classification; claim: inherence perceivable. Clause x1-perceivable. Principle 1 requires that users can perceive the information and the interface. It groups guidelines and states no before and no after."@en ;
+    rdfs:label "p1"@en .
+
+wcag:EventB-g11 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-1-text-alternatives" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence text-alternative. Clause x1-1-text-alternatives. Guideline 1.1 groups the criteria that provide text alternatives. The guideline states no event."@en ;
+    rdfs:label "g11"@en .
+
+wcag:EventB-sc111 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-1-1-non-text-content" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence text-alternative. Clause x1-1-1-non-text-content. Non-text content has a text alternative for the same purpose. Controls, time-based media, tests, and sensory content qualify that property and are not a phase."@en ;
+    rdfs:label "sc111"@en .
+
+wcag:EventB-g12 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-time-based-media" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence media-alternative. Clause x1-2-time-based-media. Guideline 1.2 groups the criteria that provide alternatives for time-based media. It states no event."@en ;
+    rdfs:label "g12"@en .
+
+wcag:EventB-sc121 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-1-audio-only-and-video-only-prerecorded" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence media-alternative. Clause x1-2-1-audio-only-and-video-only-prerecorded. Prerecorded audio-only content has a time-based alternative, and prerecorded video-only content has that alternative or an audio track, except a labeled media alternative for text."@en ;
+    rdfs:label "sc121"@en .
+
+wcag:EventB-sc122 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-2-captions-prerecorded" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence captions. Clause x1-2-2-captions-prerecorded. Prerecorded audio in synchronized media has captions, except a labeled media alternative for text."@en ;
+    rdfs:label "sc122"@en .
+
+wcag:EventB-sc123 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-3-audio-description-or-media-alternative-prerecorded" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: enumeration audio-description-or-alternative. Clause x1-2-3-audio-description-or-media-alternative-prerecorded. Synchronized media has an audio description or a time-based alternative, except a labeled media alternative for text. The edition accepts either provision. Both are properties of the media."@en ;
+    rdfs:label "sc123"@en .
+
+wcag:EventB-sc124 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-4-captions-live" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence captions. Clause x1-2-4-captions-live. Live audio in synchronized media has captions."@en ;
+    rdfs:label "sc124"@en .
+
+wcag:EventB-sc125 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-5-audio-description-prerecorded" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence audio-description. Clause x1-2-5-audio-description-prerecorded. Prerecorded video in synchronized media has audio description."@en ;
+    rdfs:label "sc125"@en .
+
+wcag:EventB-sc126 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-6-sign-language-prerecorded" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence sign-language. Clause x1-2-6-sign-language-prerecorded. Prerecorded audio in synchronized media has sign-language interpretation."@en ;
+    rdfs:label "sc126"@en .
+
+wcag:EventB-sc127 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-7-extended-audio-description-prerecorded" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence extended-audio-description. Clause x1-2-7-extended-audio-description-prerecorded. Where foreground pauses are too short for ordinary audio description, prerecorded synchronized video has extended audio description. The condition qualifies which media have that property."@en ;
+    rdfs:label "sc127"@en .
+
+wcag:EventB-sc128 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-8-media-alternative-prerecorded" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence media-alternative. Clause x1-2-8-media-alternative-prerecorded. Prerecorded synchronized media and prerecorded video-only media have a time-based alternative."@en ;
+    rdfs:label "sc128"@en .
+
+wcag:EventB-sc129 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-2-9-audio-only-live" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence media-alternative. Clause x1-2-9-audio-only-live. Live audio-only content has a time-based alternative that presents equivalent information."@en ;
+    rdfs:label "sc129"@en .
+
+wcag:EventB-g13 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-3-adaptable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence adaptable. Clause x1-3-adaptable. Guideline 1.3 groups the criteria that keep information and structure when presentation changes. It states no event."@en ;
+    rdfs:label "g13"@en .
+
+wcag:EventB-sc131 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-3-1-info-and-relationships" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence structure. Clause x1-3-1-info-and-relationships. Information, structure, and relationships conveyed by presentation are programmatically determined or available in text."@en ;
+    rdfs:label "sc131"@en .
+
+wcag:EventB-sc132 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-3-2-meaningful-sequence" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Shape; claim: order reading. Clause x1-3-2-meaningful-sequence. When presentation order affects meaning, a correct reading sequence can be programmatically determined. The sequence is an order of parts that are present together. The shape is not a phase."@en ;
+    rdfs:label "sc132"@en .
+
+wcag:EventB-sc133 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-3-3-sensory-characteristics" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence instructions. Clause x1-3-3-sensory-characteristics. Instructions for understanding and operating content do not rely only on shape, color, size, location, orientation, or sound."@en ;
+    rdfs:label "sc133"@en .
+
+wcag:EventB-sc134 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-3-4-orientation" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence orientation. Clause x1-3-4-orientation. Content does not lock view and operation to a single display orientation unless that orientation is essential. The essential cases qualify the property."@en ;
+    rdfs:label "sc134"@en .
+
+wcag:EventB-sc135 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-3-5-identify-input-purpose" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:InputPurpose ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#InputPurpose; class: Classification; claim: enumeration InputPurpose. Clause x1-3-5-identify-input-purpose. The purpose of an input that collects information about the user can be programmatically determined when the purpose is one of the section 7 tokens and the technology supports that identification. The tokens are the closed enumeration already in the glossary module."@en ;
+    rdfs:label "sc135"@en .
+
+wcag:EventB-sc136 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-3-6-identify-purpose" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: inherence purpose. Clause x1-3-6-identify-purpose. In markup content, the purpose of user interface components, icons, and regions can be programmatically determined."@en ;
+    rdfs:label "sc136"@en .
+
+wcag:EventB-g14 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-distinguishable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence distinguishable. Clause x1-4-distinguishable. Guideline 1.4 groups the criteria that separate foreground from background. It states no event."@en ;
+    rdfs:label "g14"@en .
+
+wcag:EventB-sc141 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-1-use-of-color" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence color. Clause x1-4-1-use-of-color. Color is not the only visual means of conveying information, indicating an action, prompting a response, or distinguishing an element."@en ;
+    rdfs:label "sc141"@en .
+
+wcag:EventB-sc142 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-2-audio-control" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: enumeration pause-or-volume. Clause x1-4-2-audio-control. If audio plays automatically for more than three seconds, a mechanism pauses or stops it, or a mechanism controls its volume apart from the system volume. The edition accepts either mechanism. Both are properties of the page. The same property is the non-interference cross-reference."@en ;
+    rdfs:label "sc142"@en .
+
+wcag:EventB-sc143 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-3-contrast-minimum" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:SuccessCriterion ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#SuccessCriterion; class: Classification; claim: functional minimumContrastRatio. Clause x1-4-3-contrast-minimum. Text and images of text have a contrast ratio of at least 4.5 to 1, with a lower threshold for large text and no threshold for incidental text and logotypes. The ratio is the literal on the criterion. The sRGB arithmetic is not a class in this closure."@en ;
+    rdfs:label "sc143"@en .
+
+wcag:EventB-sc144 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-4-resize-text" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: functional minimumTextResizePercent. Clause x1-4-4-resize-text. Except for captions and images of text, text can be resized to 200 percent without loss of content or functionality. The percentage is the literal on the criterion. The capability is a property of the text."@en ;
+    rdfs:label "sc144"@en .
+
+wcag:EventB-sc145 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-5-images-of-text" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence text. Clause x1-4-5-images-of-text. Where the technology can present text as text, information is conveyed by text rather than by an image of text, except a customizable image and an essential presentation such as a logotype."@en ;
+    rdfs:label "sc145"@en .
+
+wcag:EventB-sc146 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-6-contrast-enhanced" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:SuccessCriterion ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#SuccessCriterion; class: Classification; claim: functional minimumContrastRatio. Clause x1-4-6-contrast-enhanced. Text and images of text have a contrast ratio of at least 7 to 1, with the large-text, incidental, and logotype qualifications. The ratio is the literal on the criterion."@en ;
+    rdfs:label "sc146"@en .
+
+wcag:EventB-sc147 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-7-low-or-no-background-audio" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: enumeration background-audio. Clause x1-4-7-low-or-no-background-audio. Prerecorded speech that is not a CAPTCHA, a logo, or primarily musical has no background, or the background can be turned off, or the background is at least 20 decibels quieter. The edition accepts any of those properties."@en ;
+    rdfs:label "sc147"@en .
+
+wcag:EventB-sc148 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-8-visual-presentation" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: enumeration visual-presentation. Clause x1-4-8-visual-presentation. A mechanism lets the user select colors, keep line length within 80 characters, avoid full justification, set the stated spacing, and resize text to 200 percent without horizontal scrolling. Those settings are properties of the presentation."@en ;
+    rdfs:label "sc148"@en .
+
+wcag:EventB-sc149 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-9-images-of-text-no-exception" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence text. Clause x1-4-9-images-of-text-no-exception. Images of text are used only for decoration or where a particular presentation is essential, including a logotype."@en ;
+    rdfs:label "sc149"@en .
+
+wcag:EventB-sc1410 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-10-reflow" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence reflow. Clause x1-4-10-reflow. Content can be presented without loss of information or functionality and without two-dimensional scrolling at the stated CSS-pixel sizes, except parts whose meaning requires a two-dimensional layout."@en ;
+    rdfs:label "sc1410"@en .
+
+wcag:EventB-sc1411 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-11-non-text-contrast" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: inherence contrast. Clause x1-4-11-non-text-contrast. Visual information that identifies a user interface component or its states, and the parts of a graphic needed to understand it, have a contrast ratio of at least 3 to 1, with the inactive and user-agent exceptions."@en ;
+    rdfs:label "sc1411"@en .
+
+wcag:EventB-sc1412 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-12-text-spacing" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence text-spacing. Clause x1-4-12-text-spacing. Content remains usable when the stated text spacing is applied. The spacing values are properties of the presentation."@en ;
+    rdfs:label "sc1412"@en .
+
+wcag:EventB-hover-remain-carrier a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    ebcov:status "context" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rodinComponent "WcagHoverRemain.buc" ;
+    ebcov:rodinElement "Content" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: carrier set. Clause x1-4-13-content-on-hover-or-focus. Content is wcag:WebContent. The set is the additional content a guard quantifies over."@en ;
+    rdfs:label "hover-remain-carrier"@en .
+
+wcag:EventB-hover-remain-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    ebcov:status "machine" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rodinComponent "HoverRemain.bum" ;
+    ebcov:rodinElement "movePointer" ;
+    ebcov:guard "phase=triggered" ;
+    ebcov:guard "content∈Content" ;
+    ebcov:action "phase ≔ remaining" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Transition; claim: triggered, after remaining. Clause x1-4-13-content-on-hover-or-focus. Once hover has revealed additional content, moving the pointer onto that content leaves it in place. wcag:WebContent is that content. The pointer is not a class in this closure and is not identified with the content."@en ;
+    rdfs:label "hover-remain-event"@en .
+
+wcag:EventB-hover-remain-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "HoverRemain_flag.bum" ;
+    ebcov:rodinElement "remainsFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: flag of the completed transition. Clause x1-4-13-content-on-hover-or-focus. The variable is machine state, not a gUFO class."@en ;
+    rdfs:label "hover-remain-flag"@en .
+
+wcag:EventB-hover-remain-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    ebcov:status "refinement" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rodinComponent "HoverRemain_flag.bum" ;
+    ebcov:rodinElement "movePointer" ;
+    ebcov:refines "movePointer" ;
+    ebcov:guard "phase=triggered" ;
+    ebcov:guard "content∈Content" ;
+    ebcov:action "phase ≔ remaining" ;
+    ebcov:action "remainsFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Transition; claim: triggered, after remaining. Clause x1-4-13-content-on-hover-or-focus. The concrete event sets the flag as the phase takes the after-value. The guards are the abstract guards."@en ;
+    rdfs:label "hover-remain-flag-event"@en .
+
+wcag:EventB-hover-remain-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "HoverRemain_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase equals the after-value exactly when the flag is true. Clause x1-4-13-content-on-hover-or-focus. The gluing invariant is the only link between the phase and the flag. The flag is machine state."@en ;
+    rdfs:label "hover-remain-glue"@en .
+
+wcag:EventB-hover-remain-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WcagHoverRemain.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: triggered, after remaining. Clause x1-4-13-content-on-hover-or-focus. The phase constants are machine state, not a gUFO class and not a second enumeration of an OWL one."@en ;
+    rdfs:label "hover-remain-phase"@en .
+
+wcag:EventB-sc1413-dismiss a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence mechanism. Clause x1-4-13-content-on-hover-or-focus. Where hover or focus shows additional content, a mechanism can dismiss that content without moving the pointer or the keyboard focus, except an input error or content that does not obscure other content. The mechanism is a property of the content."@en ;
+    rdfs:label "sc1413-dismiss"@en .
+
+wcag:EventB-sc1413-persist a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x1-4-13-content-on-hover-or-focus" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence persistence. Clause x1-4-13-content-on-hover-or-focus. Additional content shown by hover or focus stays visible until the trigger is removed, the user dismisses it, or the information is no longer valid. Those conditions qualify the property. The content and the trigger are present together, and the sentence does not replace a value. The shape of that pairing is not a phase. The user-agent tooltip exception is a property of content the author does not restyle."@en ;
+    rdfs:label "sc1413-persist"@en .
+
+wcag:EventB-p2 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-operable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Principle ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Principle; class: Classification; claim: inherence operable. Clause x2-operable. Principle 2 requires that users can operate the interface and move through the content. It groups guidelines and states no before and no after."@en ;
+    rdfs:label "p2"@en .
+
+wcag:EventB-g21 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-keyboard-accessible" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence keyboard. Clause x2-1-keyboard-accessible. Guideline 2.1 groups the criteria for keyboard operation. It states no event."@en ;
+    rdfs:label "g21"@en .
+
+wcag:EventB-sc211 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-1-keyboard" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence keyboard. Clause x2-1-1-keyboard. All functionality is operable through a keyboard interface without timing individual keystrokes, except a function that depends on the path of the user's movement. Mouse input may exist beside the keyboard. The capability is a property of the content."@en ;
+    rdfs:label "sc211"@en .
+
+wcag:EventB-keyboard-release-carrier a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-2-no-keyboard-trap" ;
+    ebcov:status "context" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "WcagKeyboardRelease.buc" ;
+    ebcov:rodinElement "Component" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: carrier set. Clause x2-1-2-no-keyboard-trap. Component is wcag:UserInterfaceComponent. Focus is not identified with the component."@en ;
+    rdfs:label "keyboard-release-carrier"@en .
+
+wcag:EventB-keyboard-release-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-2-no-keyboard-trap" ;
+    ebcov:status "machine" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "KeyboardRelease.bum" ;
+    ebcov:rodinElement "moveFocusAway" ;
+    ebcov:guard "phase=held" ;
+    ebcov:guard "component∈Component" ;
+    ebcov:action "phase ≔ released" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Transition; claim: held, after released. Clause x2-1-2-no-keyboard-trap. Keyboard focus that can enter a component can also leave it by keyboard alone. Arrival is the phase held. Departure is the after-value released."@en ;
+    rdfs:label "keyboard-release-event"@en .
+
+wcag:EventB-keyboard-release-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-2-no-keyboard-trap" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "KeyboardRelease_flag.bum" ;
+    ebcov:rodinElement "releasedFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: flag of the completed transition. Clause x2-1-2-no-keyboard-trap. The variable is machine state, not a gUFO class."@en ;
+    rdfs:label "keyboard-release-flag"@en .
+
+wcag:EventB-keyboard-release-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-2-no-keyboard-trap" ;
+    ebcov:status "refinement" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "KeyboardRelease_flag.bum" ;
+    ebcov:rodinElement "moveFocusAway" ;
+    ebcov:refines "moveFocusAway" ;
+    ebcov:guard "phase=held" ;
+    ebcov:guard "component∈Component" ;
+    ebcov:action "phase ≔ released" ;
+    ebcov:action "releasedFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Transition; claim: held, after released. Clause x2-1-2-no-keyboard-trap. The concrete event sets the flag as the phase takes the after-value. The guards are the abstract guards."@en ;
+    rdfs:label "keyboard-release-flag-event"@en .
+
+wcag:EventB-keyboard-release-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-2-no-keyboard-trap" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "KeyboardRelease_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase equals the after-value exactly when the flag is true. Clause x2-1-2-no-keyboard-trap. The gluing invariant is the only link between the phase and the flag. The flag is machine state."@en ;
+    rdfs:label "keyboard-release-glue"@en .
+
+wcag:EventB-keyboard-release-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-2-no-keyboard-trap" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WcagKeyboardRelease.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: held, after released. Clause x2-1-2-no-keyboard-trap. The phase constants are machine state, not a gUFO class and not a second enumeration of an OWL one."@en ;
+    rdfs:label "keyboard-release-phase"@en .
+
+wcag:EventB-sc212-advice a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-2-no-keyboard-trap" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: inherence advice. Clause x2-1-2-no-keyboard-trap. When leaving a component takes more than unmodified arrow or tab keys or another standard exit, the user is told the method. That advice inheres in the component. It is not a second phase of moving focus away."@en ;
+    rdfs:label "sc212-advice"@en .
+
+wcag:EventB-sc213 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-3-keyboard-no-exception" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence keyboard. Clause x2-1-3-keyboard-no-exception. All functionality is operable through a keyboard interface with no path-of-movement exception."@en ;
+    rdfs:label "sc213"@en .
+
+wcag:EventB-sc214 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-1-4-character-key-shortcuts" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: enumeration shortcut. Clause x2-1-4-character-key-shortcuts. A shortcut that uses only a character can be turned off, or remapped to include a non-printable key, or left active only while its component has focus. The edition accepts any of those properties. It does not require the focus-only regime as the after-state."@en ;
+    rdfs:label "sc214"@en .
+
+wcag:EventB-g22 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-enough-time" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence time. Clause x2-2-enough-time. Guideline 2.2 groups the criteria that give users enough time. It states no event."@en ;
+    rdfs:label "g22"@en .
+
+wcag:EventB-sc221 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-1-timing-adjustable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: enumeration time-limit. Clause x2-2-1-timing-adjustable. Each time limit set by the content can be turned off, adjusted by at least ten times, or extended at least ten times after a 20 second warning, or it is a real-time exception, an essential exception, or longer than 20 hours. The edition accepts any of those properties."@en ;
+    rdfs:label "sc221"@en .
+
+wcag:EventB-sc222 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-2-pause-stop-hide" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence mechanism. Clause x2-2-2-pause-stop-hide. Moving, blinking, or scrolling information that starts automatically, lasts more than five seconds, and is shown with other content has a mechanism to pause, stop, or hide it, unless the motion is essential. Auto-updating information has a mechanism to pause, stop, hide, or control the update frequency, unless essential. The mechanism is a property of the content."@en ;
+    rdfs:label "sc222"@en .
+
+wcag:EventB-sc223 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-3-no-timing" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence timing. Clause x2-2-3-no-timing. Timing is not an essential part of the activity, except for real-time events. The exception qualifies the property."@en ;
+    rdfs:label "sc223"@en .
+
+wcag:EventB-sc224 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-4-interruptions" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence interruptions. Clause x2-2-4-interruptions. The user can postpone or suppress interruptions, except an emergency. The capability is a property of the content."@en ;
+    rdfs:label "sc224"@en .
+
+wcag:EventB-reauthenticate-carrier a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-5-re-authenticating" ;
+    ebcov:status "context" ;
+    ebcov:subject wcag:UserActivity ;
+    ebcov:rodinComponent "WcagReauthenticate.buc" ;
+    ebcov:rodinElement "Activity" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserActivity; class: Classification; claim: carrier set. Clause x2-2-5-re-authenticating. Activity is wcag:UserActivity. The set is the individuals the event quantifies over. It is not an enumeration of stored data."@en ;
+    rdfs:label "reauthenticate-carrier"@en .
+
+wcag:EventB-reauthenticate-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-5-re-authenticating" ;
+    ebcov:status "machine" ;
+    ebcov:subject wcag:UserActivity ;
+    ebcov:rodinComponent "Reauthenticate.bum" ;
+    ebcov:rodinElement "continueActivity" ;
+    ebcov:guard "phase=expired" ;
+    ebcov:guard "activity∈Activity" ;
+    ebcov:action "phase ≔ continued" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/wcag#UserActivity; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserActivity; class: Transition; claim: expired, after continued. Clause x2-2-5-re-authenticating. After a signed-in session has ended, signing in again lets the same activity go on and keeps the data that was already there. wcag:UserActivity types that continuation. The preserved flag is machine state for the data, and the activity is not identified with the data."@en ;
+    rdfs:label "reauthenticate-event"@en .
+
+wcag:EventB-reauthenticate-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-5-re-authenticating" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "Reauthenticate_flag.bum" ;
+    ebcov:rodinElement "preservedFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: flag of the completed transition. Clause x2-2-5-re-authenticating. The variable is machine state, not a gUFO class."@en ;
+    rdfs:label "reauthenticate-flag"@en .
+
+wcag:EventB-reauthenticate-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-5-re-authenticating" ;
+    ebcov:status "refinement" ;
+    ebcov:subject wcag:UserActivity ;
+    ebcov:rodinComponent "Reauthenticate_flag.bum" ;
+    ebcov:rodinElement "continueActivity" ;
+    ebcov:refines "continueActivity" ;
+    ebcov:guard "phase=expired" ;
+    ebcov:guard "activity∈Activity" ;
+    ebcov:action "phase ≔ continued" ;
+    ebcov:action "preservedFlag ≔ TRUE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/wcag#UserActivity; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserActivity; class: Transition; claim: expired, after continued. Clause x2-2-5-re-authenticating. The concrete event sets the flag as the phase takes the after-value. The guards are the abstract guards."@en ;
+    rdfs:label "reauthenticate-flag-event"@en .
+
+wcag:EventB-reauthenticate-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-5-re-authenticating" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "Reauthenticate_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase equals the after-value exactly when the flag is true. Clause x2-2-5-re-authenticating. The gluing invariant is the only link between the phase and the flag. The flag is machine state."@en ;
+    rdfs:label "reauthenticate-glue"@en .
+
+wcag:EventB-reauthenticate-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-5-re-authenticating" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WcagReauthenticate.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: expired, after continued. Clause x2-2-5-re-authenticating. The phase constants are machine state, not a gUFO class and not a second enumeration of an OWL one."@en ;
+    rdfs:label "reauthenticate-phase"@en .
+
+wcag:EventB-sc226 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-2-6-timeouts" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence warning. Clause x2-2-6-timeouts. Users are warned how long inactivity may last before data loss, unless the data is kept for more than 20 hours. The warning is a property of the content. The privacy note does not choose a consent after-state."@en ;
+    rdfs:label "sc226"@en .
+
+wcag:EventB-g23 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-3-seizures-and-physical-reactions" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence flash. Clause x2-3-seizures-and-physical-reactions. Guideline 2.3 groups the criteria that limit flashes and motion. It states no event."@en ;
+    rdfs:label "g23"@en .
+
+wcag:EventB-sc231 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-3-1-three-flashes-or-below-threshold" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence flash. Clause x2-3-1-three-flashes-or-below-threshold. Pages do not contain anything that flashes more than three times in one second, or the flash is below the general flash and red flash thresholds. The thresholds are the cited test methods, and this closure declares no flash-table class. The bound is a property of the page."@en ;
+    rdfs:label "sc231"@en .
+
+wcag:EventB-sc232 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-3-2-three-flashes" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence flash. Clause x2-3-2-three-flashes. Pages do not contain anything that flashes more than three times in one second."@en ;
+    rdfs:label "sc232"@en .
+
+wcag:EventB-sc233 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-3-3-animation-from-interactions" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence animation. Clause x2-3-3-animation-from-interactions. Motion animation triggered by interaction can be disabled, unless the animation is essential. The capability is a property of the content."@en ;
+    rdfs:label "sc233"@en .
+
+wcag:EventB-g24 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-navigable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence navigation. Clause x2-4-navigable. Guideline 2.4 groups the criteria that help users navigate and find content. It states no event."@en ;
+    rdfs:label "g24"@en .
+
+wcag:EventB-sc241 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-1-bypass-blocks" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPageSet ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPageSet; class: Classification; claim: inherence mechanism. Clause x2-4-1-bypass-blocks. A mechanism bypasses blocks of content that repeat across multiple web pages."@en ;
+    rdfs:label "sc241"@en .
+
+wcag:EventB-sc242 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-2-page-titled" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPage ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPage; class: Classification; claim: inherence title. Clause x2-4-2-page-titled. Web pages have titles that describe topic or purpose."@en ;
+    rdfs:label "sc242"@en .
+
+wcag:EventB-sc243 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-3-focus-order" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Shape; claim: order focus. Clause x2-4-3-focus-order. If sequential navigation affects meaning or operation, focusable components receive focus in an order that preserves meaning and operability. The components are present together. The shape is not a phase."@en ;
+    rdfs:label "sc243"@en .
+
+wcag:EventB-sc244 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-4-link-purpose-in-context" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence link-purpose. Clause x2-4-4-link-purpose-in-context. The purpose of each link can be determined from the link text alone or with its programmatically determined context, except a purpose that is ambiguous to users in general."@en ;
+    rdfs:label "sc244"@en .
+
+wcag:EventB-sc245 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-5-multiple-ways" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPageSet ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPageSet; class: Classification; claim: cardinality ways. Clause x2-4-5-multiple-ways. More than one way locates a web page in a set of web pages, except a page that is the result of, or a step in, a process."@en ;
+    rdfs:label "sc245"@en .
+
+wcag:EventB-sc246 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-6-headings-and-labels" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence label. Clause x2-4-6-headings-and-labels. Headings and labels describe topic or purpose."@en ;
+    rdfs:label "sc246"@en .
+
+wcag:EventB-sc247 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-7-focus-visible" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: inherence focus-indicator. Clause x2-4-7-focus-visible. Any keyboard operable interface has a mode in which the keyboard focus indicator is visible."@en ;
+    rdfs:label "sc247"@en .
+
+wcag:EventB-sc248 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-8-location" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPageSet ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPageSet; class: Classification; claim: inherence location. Clause x2-4-8-location. Information about the user's location within a set of web pages is available."@en ;
+    rdfs:label "sc248"@en .
+
+wcag:EventB-sc249 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-9-link-purpose-link-only" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence mechanism. Clause x2-4-9-link-purpose-link-only. A mechanism lets the purpose of each link be identified from the link text alone, except a purpose that is ambiguous to users in general."@en ;
+    rdfs:label "sc249"@en .
+
+wcag:EventB-sc2410 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-4-10-section-headings" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence heading. Clause x2-4-10-section-headings. Section headings organize the content. The criterion covers sections of writing and leaves user interface components to the name, role, and value criterion."@en ;
+    rdfs:label "sc2410"@en .
+
+wcag:EventB-g25 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-5-input-modalities" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence input. Clause x2-5-input-modalities. Guideline 2.5 groups the criteria for pointer, motion, and other inputs. It states no event."@en ;
+    rdfs:label "g25"@en .
+
+wcag:EventB-sc251 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-5-1-pointer-gestures" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence single-pointer. Clause x2-5-1-pointer-gestures. Functionality that uses a multipoint or path-based gesture can also be operated with a single pointer and no path, unless the multipoint or path gesture is essential. The capability is a property of content that interprets pointer actions."@en ;
+    rdfs:label "sc251"@en .
+
+wcag:EventB-sc252 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-5-2-pointer-cancellation" ;
+    ebcov:status "recorded" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Undetermined; claim: unresolved. Clause x2-5-2-pointer-cancellation. For a single-pointer function the edition accepts any of four regimes: the down-event executes nothing, completion is on the up-event and can be aborted or undone, the up-event reverses the down-event, or completion on the down-event is essential. It does not choose one after-state. Key-emulation is named essential. The sentence is about content that interprets pointer actions."@en ;
+    rdfs:label "sc252"@en .
+
+wcag:EventB-sc253 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-5-3-label-in-name" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: inherence name. Clause x2-5-3-label-in-name. For a component whose label includes text or an image of text, the accessible name contains the text that is presented visually."@en ;
+    rdfs:label "sc253"@en .
+
+wcag:EventB-sc254 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-5-4-motion-actuation" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence motion. Clause x2-5-4-motion-actuation. Functionality operated by device motion or user motion can also be operated by user interface components, and the response to motion can be disabled, except an accessibility-supported interface or motion that is essential."@en ;
+    rdfs:label "sc254"@en .
+
+wcag:EventB-sc255 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-5-5-target-size" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: functional minimumTargetCssPixels. Clause x2-5-5-target-size. The target for pointer inputs is at least 44 by 44 CSS pixels, except an equivalent target, inline text, a user-agent size, or an essential presentation. The edge length is the literal on the criterion."@en ;
+    rdfs:label "sc255"@en .
+
+wcag:EventB-sc256 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x2-5-6-concurrent-input-mechanisms" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence input. Clause x2-5-6-concurrent-input-mechanisms. Web content does not restrict input modalities available on the platform except where the restriction is essential, required for security, or required to respect user settings."@en ;
+    rdfs:label "sc256"@en .
+
+wcag:EventB-p3 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-understandable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Principle ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Principle; class: Classification; claim: inherence understandable. Clause x3-understandable. Principle 3 requires that users can understand the information and the operation of the interface. It groups guidelines and states no before and no after."@en ;
+    rdfs:label "p3"@en .
+
+wcag:EventB-g31 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-1-readable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence language. Clause x3-1-readable. Guideline 3.1 groups the criteria that make text readable. It states no event."@en ;
+    rdfs:label "g31"@en .
+
+wcag:EventB-sc311 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-1-1-language-of-page" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPage ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPage; class: Classification; claim: inherence language. Clause x3-1-1-language-of-page. The default human language of each web page can be programmatically determined."@en ;
+    rdfs:label "sc311"@en .
+
+wcag:EventB-sc312 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-1-2-language-of-parts" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence language. Clause x3-1-2-language-of-parts. The human language of each passage or phrase can be programmatically determined, except proper names, technical terms, indeterminate words, and words that have become vernacular."@en ;
+    rdfs:label "sc312"@en .
+
+wcag:EventB-sc313 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-1-3-unusual-words" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence mechanism. Clause x3-1-3-unusual-words. A mechanism identifies the specific definitions of words or phrases used in an unusual or restricted way, including idioms and jargon."@en ;
+    rdfs:label "sc313"@en .
+
+wcag:EventB-sc314 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-1-4-abbreviations" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence mechanism. Clause x3-1-4-abbreviations. A mechanism identifies the expanded form or meaning of abbreviations."@en ;
+    rdfs:label "sc314"@en .
+
+wcag:EventB-sc315 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-1-5-reading-level" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: enumeration reading-level. Clause x3-1-5-reading-level. When text, after proper names and titles are removed, needs more than lower-secondary reading ability, supplemental content or a version within that reading level is available. The edition accepts either provision. The education bands are the cited UNESCO classification, and this closure declares no band class."@en ;
+    rdfs:label "sc315"@en .
+
+wcag:EventB-sc316 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-1-6-pronunciation" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence mechanism. Clause x3-1-6-pronunciation. A mechanism identifies the pronunciation of words whose meaning is ambiguous without it."@en ;
+    rdfs:label "sc316"@en .
+
+wcag:EventB-g32 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-predictable" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence predictable. Clause x3-2-predictable. Guideline 3.2 groups the criteria that make content appear and operate predictably. It states no event."@en ;
+    rdfs:label "g32"@en .
+
+wcag:EventB-on-focus-carrier a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-1-on-focus" ;
+    ebcov:status "context" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "WcagOnFocus.buc" ;
+    ebcov:rodinElement "Component" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: carrier set. Clause x3-2-1-on-focus. Component is wcag:UserInterfaceComponent. The set is the individuals a guard quantifies over, and it adds no member."@en ;
+    rdfs:label "on-focus-carrier"@en .
+
+wcag:EventB-on-focus-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-1-on-focus" ;
+    ebcov:status "machine" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "OnFocus.bum" ;
+    ebcov:rodinElement "receiveFocus" ;
+    ebcov:guard "phase=idle" ;
+    ebcov:guard "component∈Component" ;
+    ebcov:action "phase ≔ steady" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Transition; claim: idle, after steady. Clause x3-2-1-on-focus. Focus arriving on a component leaves the surrounding context as it was. The component and any context change stay distinct individuals."@en ;
+    rdfs:label "on-focus-event"@en .
+
+wcag:EventB-on-focus-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-1-on-focus" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "OnFocus_flag.bum" ;
+    ebcov:rodinElement "steadyFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: flag of the completed transition. Clause x3-2-1-on-focus. The variable is machine state, not a gUFO class."@en ;
+    rdfs:label "on-focus-flag"@en .
+
+wcag:EventB-on-focus-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-1-on-focus" ;
+    ebcov:status "refinement" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "OnFocus_flag.bum" ;
+    ebcov:rodinElement "receiveFocus" ;
+    ebcov:refines "receiveFocus" ;
+    ebcov:guard "phase=idle" ;
+    ebcov:guard "component∈Component" ;
+    ebcov:action "phase ≔ steady" ;
+    ebcov:action "steadyFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Transition; claim: idle, after steady. Clause x3-2-1-on-focus. The concrete event sets the flag as the phase takes the after-value. The guards are the abstract guards."@en ;
+    rdfs:label "on-focus-flag-event"@en .
+
+wcag:EventB-on-focus-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-1-on-focus" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "OnFocus_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase equals the after-value exactly when the flag is true. Clause x3-2-1-on-focus. The gluing invariant is the only link between the phase and the flag. The flag is machine state."@en ;
+    rdfs:label "on-focus-glue"@en .
+
+wcag:EventB-on-focus-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-1-on-focus" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WcagOnFocus.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: idle, after steady. Clause x3-2-1-on-focus. The phase constants are machine state, not a gUFO class and not a second enumeration of an OWL one."@en ;
+    rdfs:label "on-focus-phase"@en .
+
+wcag:EventB-on-input-carrier a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-2-on-input" ;
+    ebcov:status "context" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "WcagOnInput.buc" ;
+    ebcov:rodinElement "Component" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: carrier set. Clause x3-2-2-on-input. Component is wcag:UserInterfaceComponent. Notice is machine state: advised or unadvised. It is not a gUFO class."@en ;
+    rdfs:label "on-input-carrier"@en .
+
+wcag:EventB-on-input-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-2-on-input" ;
+    ebcov:status "machine" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "OnInput.bum" ;
+    ebcov:rodinElement "changeSetting" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "component∈Component" ;
+    ebcov:guard "notice=unadvised" ;
+    ebcov:action "phase ≔ steady" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Transition; claim: open, after steady. Clause x3-2-2-on-input. An unadvised change to a component setting leaves the context unmoved. The guard notice=unadvised is that missing advice. The edition states no after-value for a setting change the user was told about beforehand, so that case is not a second action."@en ;
+    rdfs:label "on-input-event"@en .
+
+wcag:EventB-on-input-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-2-on-input" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "OnInput_flag.bum" ;
+    ebcov:rodinElement "steadyFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: flag of the completed transition. Clause x3-2-2-on-input. The variable is machine state, not a gUFO class."@en ;
+    rdfs:label "on-input-flag"@en .
+
+wcag:EventB-on-input-flag-event a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-2-on-input" ;
+    ebcov:status "refinement" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rodinComponent "OnInput_flag.bum" ;
+    ebcov:rodinElement "changeSetting" ;
+    ebcov:refines "changeSetting" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "component∈Component" ;
+    ebcov:guard "notice=unadvised" ;
+    ebcov:action "phase ≔ steady" ;
+    ebcov:action "steadyFlag ≔ TRUE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Transition; claim: open, after steady. Clause x3-2-2-on-input. The concrete event sets the flag as the phase takes the after-value. The guards are the abstract guards."@en ;
+    rdfs:label "on-input-flag-event"@en .
+
+wcag:EventB-on-input-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-2-on-input" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "OnInput_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase equals the after-value exactly when the flag is true. Clause x3-2-2-on-input. The gluing invariant is the only link between the phase and the flag. The flag is machine state."@en ;
+    rdfs:label "on-input-glue"@en .
+
+wcag:EventB-on-input-notice a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-2-on-input" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WcagOnInput.buc" ;
+    ebcov:rodinElement "Notice" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: notice partition advised unadvised. Clause x3-2-2-on-input. Advice before use is machine state. The constants are not an OWL enumeration and not a second class beside wcag:UserInterfaceComponent."@en ;
+    rdfs:label "on-input-notice"@en .
+
+wcag:EventB-on-input-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-2-on-input" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "WcagOnInput.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: open, after steady. Clause x3-2-2-on-input. The phase constants are machine state, not a gUFO class and not a second enumeration of an OWL one."@en ;
+    rdfs:label "on-input-phase"@en .
+
+wcag:EventB-sc323 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-3-consistent-navigation" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPageSet ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPageSet; class: Shape; claim: order navigation. Clause x3-2-3-consistent-navigation. Navigational mechanisms repeated within a set of web pages occur in the same relative order each time, unless the user initiates a change. The mechanisms are present together. The shape is not a phase."@en ;
+    rdfs:label "sc323"@en .
+
+wcag:EventB-sc324 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-4-consistent-identification" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPageSet ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPageSet; class: Classification; claim: inherence identification. Clause x3-2-4-consistent-identification. Components that have the same functionality within a set of web pages are identified consistently."@en ;
+    rdfs:label "sc324"@en .
+
+wcag:EventB-sc325 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-2-5-change-on-request" ;
+    ebcov:status "recorded" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Undetermined; claim: unresolved. Clause x3-2-5-change-on-request. A change of context is initiated only by user request, or a mechanism can turn such changes off. The edition states both regimes and does not choose one after-state."@en ;
+    rdfs:label "sc325"@en .
+
+wcag:EventB-g33 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-input-assistance" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence input-assistance. Clause x3-3-input-assistance. Guideline 3.3 groups the criteria that help users avoid and correct mistakes. It states no event."@en ;
+    rdfs:label "g33"@en .
+
+wcag:EventB-sc331 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-1-error-identification" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: inherence identification. Clause x3-3-1-error-identification. If an input error is automatically detected, the item in error is identified and the error is described in text. The identification and the description inhere in the item. The condition qualifies which errors have that property."@en ;
+    rdfs:label "sc331"@en .
+
+wcag:EventB-sc332 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-2-labels-or-instructions" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence label. Clause x3-3-2-labels-or-instructions. Labels or instructions are provided when content requires user input. They inhere in that content."@en ;
+    rdfs:label "sc332"@en .
+
+wcag:EventB-sc333 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-3-error-suggestion" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: inherence suggestion. Clause x3-3-3-error-suggestion. If an input error is automatically detected and a correction is known, the suggestion is provided, unless doing so would jeopardize the security or purpose of the content. The suggestion inheres in the item."@en ;
+    rdfs:label "sc333"@en .
+
+wcag:EventB-sc334 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-4-error-prevention-legal-financial-data" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPage ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPage; class: Classification; claim: enumeration error-prevention. Clause x3-3-4-error-prevention-legal-financial-data. A page that creates a legal or financial commitment, that changes or deletes user-controllable data, or that submits test responses is reversible, or checks the data and offers a correction, or provides a review before submission. The edition accepts any of those properties."@en ;
+    rdfs:label "sc334"@en .
+
+wcag:EventB-sc335 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-5-help" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence help. Clause x3-3-5-help. Context-sensitive help is available."@en ;
+    rdfs:label "sc335"@en .
+
+wcag:EventB-sc336 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-6-error-prevention-all" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPage ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPage; class: Classification; claim: enumeration error-prevention. Clause x3-3-6-error-prevention-all. A page that requires the user to submit information is reversible, or checks the data and offers a correction, or provides a review before submission. The edition accepts any of those properties."@en ;
+    rdfs:label "sc336"@en .
+
+wcag:EventB-p4 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-robust" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Principle ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Principle; class: Classification; claim: inherence robust. Clause x4-robust. Principle 4 requires that a wide range of user agents, including assistive technologies, can interpret the content. It groups guidelines and states no event. A user-agent class is not in this closure, and the principle does not produce one."@en ;
+    rdfs:label "p4"@en .
+
+wcag:EventB-g41 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-1-compatible" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Guideline ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Guideline; class: Classification; claim: inherence compatible. Clause x4-1-compatible. Guideline 4.1 groups the criteria for compatibility with current and future user agents. It states no event."@en ;
+    rdfs:label "g41"@en .
+
+wcag:EventB-sc411-nest a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-1-1-parsing" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Shape; claim: order nesting. Clause x4-1-1-parsing. In markup content, elements are nested according to their specifications. The elements are present together. The shape is not a phase."@en ;
+    rdfs:label "sc411-nest"@en .
+
+wcag:EventB-sc411-well a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-1-1-parsing" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence well-formed. Clause x4-1-1-parsing. In markup content, elements have complete start and end tags, elements do not repeat an attribute, and identifiers are unique, except where the specification of the markup allows those features. Those are properties of the content. The note that HTML and XML user agents repair markup cites those languages, which this closure does not import, and section 5.1 classifies notes as not creating a further requirement."@en ;
+    rdfs:label "sc411-well"@en .
+
+wcag:EventB-sc412 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-1-2-name-role-value" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserInterfaceComponent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserInterfaceComponent; class: Classification; claim: inherence name-role-value. Clause x4-1-2-name-role-value. For every user interface component, the name and role can be programmatically determined, values the user can set can be programmatically set, and notification of changes is available to user agents, including assistive technologies. Those are properties of the component. This closure does not import a user-agent ontology, and the sentence does not produce a user-agent individual."@en ;
+    rdfs:label "sc412"@en .
+
+wcag:EventB-sc413 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-1-3-status-messages" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebContent; class: Classification; claim: inherence status-message. Clause x4-1-3-status-messages. In markup content, a status message can be programmatically determined through role or properties so that assistive technologies can present it without the message receiving focus. A status message is a change of content that is not a change of context. The property inheres in the message."@en ;
+    rdfs:label "sc413"@en .
+
+wcag:EventB-c5 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-conformance" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:ConformantWebContent ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformantWebContent; class: Classification; claim: inherence conformance. Clause x5-conformance. Section 5 collects the requirements for conformance of a whole page at one level, and it separates an optional claim from that conformance. Accessibility-supported use is the requirement in clause 5.2.4."@en ;
+    rdfs:label "c5"@en .
+
+wcag:EventB-c51 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-1-interpreting-normative-requirements" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:ConformanceRequirement ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformanceRequirement; class: Classification; claim: inherence normative-scope. Clause x5-1-interpreting-normative-requirements. The main clauses state the requirements a claim depends on. Introductory material, appendices, non-normative sections, diagrams, examples, and notes do not add such requirements. The RFC 2119 keywords keep the meanings of that citation. Markup is imported, and this machine does not restate a keyword enumeration."@en ;
+    rdfs:label "c51"@en .
+
+wcag:EventB-c52 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-2-conformance-requirements" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:ConformanceRequirement ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformanceRequirement; class: Classification; claim: cardinality requirements. Clause x5-2-conformance-requirements. A web page conforms only when every conformance requirement in the section is satisfied. The set is not a subset the author chooses."@en ;
+    rdfs:label "c52"@en .
+
+wcag:EventB-c521 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-2-1-conformance-level" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:ConformanceLevel ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformanceLevel; class: Classification; claim: enumeration ConformanceLevel. Clause x5-2-1-conformance-level. One of level A, AA, or AAA is met in full. The page satisfies every success criterion at that level and at every level that level includes, or a conforming alternate version at that level is provided. The three levels are the closed enumeration, and AA and AAA include the levels below them. A note encourages reporting further progress and discourages requiring AAA as a general site policy. Those notes add no after-state."@en ;
+    rdfs:label "c521"@en .
+
+wcag:EventB-c522 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-2-2-full-pages" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPage ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPage; class: Classification; claim: cardinality page. Clause x5-2-2-full-pages. Conformance is for a full web page and cannot be achieved by excluding part of the page. Alternatives reached from the page, and each automatically presented variation of the page, are part of that page."@en ;
+    rdfs:label "c522"@en .
+
+wcag:EventB-c523-all a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-2-3-complete-processes" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPage ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPage; class: Classification; claim: inherence conformance. Clause x5-2-3-complete-processes. When a web page is one of a series that presents a process, every page in the series conforms at the claimed level or better. Conformance of one page fails at a level that any page in the series misses. The pages are the individuals that must conform. Clause 2.2.5 is the transition of wcag:UserActivity. This clause does not change that activity's phase."@en ;
+    rdfs:label "c523-all"@en .
+
+wcag:EventB-c523-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-2-3-complete-processes" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserActivity ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserActivity; class: Shape; claim: order steps. Clause x5-2-3-complete-processes. A process is a sequence of steps that accomplish an activity. The steps and the pages that present them are present together. The shape is not a phase. The glossary example of a test that gates a form is an example, and section 5.1 gives examples no separate requirement."@en ;
+    rdfs:label "c523-order"@en .
+
+wcag:EventB-c524 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-2-4-only-accessibility-supported-ways-of-using-technologies" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:Technology ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#Technology; class: Classification; claim: inherence accessibility-supported. Clause x5-2-4-only-accessibility-supported-ways-of-using-technologies. Only accessibility-supported ways of using technologies are relied upon, and information that is not accessibility supported is also available in a way that is. Support means tested interoperability with assistive technology in the content's languages, and a user agent that meets one of the four availability conditions. The edition accepts any of those four conditions. A note declines to fix how much assistive-technology support is enough, and section 5.1 gives that note no requirement."@en ;
+    rdfs:label "c524"@en .
+
+wcag:EventB-c525 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-2-5-non-interference" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:WebPage ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#WebPage; class: Classification; claim: inherence non-interference. Clause x5-2-5-non-interference. Technology that is not accessibility supported, or that is used in a non-conforming way, does not block access to the rest of the page. The page still meets the conformance requirements when a technology that is not relied upon is turned on, turned off, or unsupported. Clauses 1.4.2, 2.1.2, 2.3.1, and 2.2.2 are the sentences already read under those numbers. A page that cannot conform is outside the scope of a claim."@en ;
+    rdfs:label "c525"@en .
+
+wcag:EventB-c53 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-3-conformance-claims-optional" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:ConformanceClaim ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformanceClaim; class: Classification; claim: cardinality claim. Clause x5-3-conformance-claims-optional. Conformance is defined for web pages. A claim is optional, and a claim may cover one page, a series of pages, or multiple related pages. The page can conform with no claim."@en ;
+    rdfs:label "c53"@en .
+
+wcag:EventB-c531 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-3-1-required-components-of-a-conformance-claim" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:ConformanceClaim ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformanceClaim; class: Shape; claim: order claim-parts. Clause x5-3-1-required-components-of-a-conformance-claim. If a claim is made, it includes the date, the guidelines title with version and URI, the level, a description of the pages, and the technologies relied upon. Those parts are present together. The shape is not a phase. A logo used as a claim needs the same parts. A product with no URI before installation may state that it would conform when installed."@en ;
+    rdfs:label "c531"@en .
+
+wcag:EventB-c532 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-3-2-optional-components-of-a-conformance-claim" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:ConformanceClaim ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformanceClaim; class: Classification; claim: inherence optional-parts. Clause x5-3-2-optional-components-of-a-conformance-claim. Beyond the required parts, further lists and metadata are recommended and are not required for the claim to exist. The edition does not make any optional part an after-state."@en ;
+    rdfs:label "c532"@en .
+
+wcag:EventB-c54 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-4-statement-of-partial-conformance-third-party-content" ;
+    ebcov:status "recorded" ;
+    ebcov:subject wcag:ConformanceClaim ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformanceClaim; class: Undetermined; claim: unresolved. Clause x5-4-statement-of-partial-conformance-third-party-content. For a page whose later content the author does not control, the edition offers two options and does not choose: monitor and repair within two business days, in which case non-conforming content is removed or brought into conformance, or publish a statement that the page would conform if identified uncontrolled parts were removed. Removal and repair are two results, and the statement is a third. No single after-state is chosen."@en ;
+    rdfs:label "c54"@en .
+
+wcag:EventB-c55 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-5-statement-of-partial-conformance-language" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:ConformanceClaim ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#ConformanceClaim; class: Classification; claim: inherence partial-statement. Clause x5-5-statement-of-partial-conformance-language. A statement of partial conformance due to language may say that the page would conform if accessibility support existed for the listed languages. The statement is an optional description. It does not change the page."@en ;
+    rdfs:label "c55"@en .
+
+wcag:EventB-glossary-entries a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x6-glossary" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:GlossaryEntry ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#GlossaryEntry; class: Classification; claim: inherence definition. Clause x6-glossary. Each glossary entry states one defined meaning used by the criteria and the conformance requirements. Web content, a web page, a set of web pages, a user interface component, a technology, and a conformance claim are the classes already declared for those meanings. A change of context is the closed list of major changes of user agent, viewport, focus, or content that changes the meaning of the page. A down-event and an up-event are platform events defined as terms, not occurrences this recommendation steps through. The contrast formula and the education bands stay with their citations."@en ;
+    rdfs:label "glossary-entries"@en .
+
+wcag:EventB-glossary-process a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x6-glossary" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:UserActivity ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#UserActivity; class: Shape; claim: order steps. Clause x6-glossary. The glossary meaning of process is a series of user actions required to complete an activity. The actions are present together as that series. The shape is not a phase. wcag:UserActivity is the event of carrying the series out, and clause 2.2.5 is the transition of that class. The shopping and registration examples illustrate the term, and section 5.1 gives examples no separate requirement."@en ;
+    rdfs:label "glossary-process"@en .
+
+wcag:EventB-purposes a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x7-input-purposes-for-user-interface-components" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject wcag:InputPurpose ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/wcag#InputPurpose; class: Classification; claim: enumeration InputPurpose. Clause x7-input-purposes-for-user-interface-components. Section 7 is the closed list of input purposes. Each purpose is one individual, and the token is a label for that purpose. Another technology may use a different token for the same purpose. The list adds no event."@en ;
+    rdfs:label "purposes"@en .
+
+wcag:EventB-appa a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "a-change-log" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause a-change-log. The change log lists editorial history. Section 5.1 gives an appendix no conformance requirement, and the log states no event."@en ;
+    rdfs:label "appa"@en .
+
+wcag:EventB-appb1 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "b-1-participants-of-the-ag-wg-active-in-the-development-of-this-document" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause b-1-participants-of-the-ag-wg-active-in-the-development-of-this-document. The appendix names working-group participants. It states no event and no after-state."@en ;
+    rdfs:label "appb1"@en .
+
+wcag:EventB-appb2 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "b-2-other-previously-active-wcag-wg-participants-and-other-contributors-to-wcag-2-0-wcag-2-1-or-supporting-resources" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause b-2-other-previously-active-wcag-wg-participants-and-other-contributors-to-wcag-2-0-wcag-2-1-or-supporting-resources. The appendix names earlier contributors. It states no event and no after-state."@en ;
+    rdfs:label "appb2"@en .
+
+wcag:EventB-appb3 a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "b-3-enabling-funders" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause b-3-enabling-funders. The appendix names funders. It states no event and no after-state."@en ;
+    rdfs:label "appb3"@en .
+
+wcag:EventB-appc a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "c-1-informative-references" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause c-1-informative-references. The informative bibliography names documents and does not import their classes. It states no event and no after-state. Citation records stay in ontology/references.ttl."@en ;
+    rdfs:label "appc"@en .
+

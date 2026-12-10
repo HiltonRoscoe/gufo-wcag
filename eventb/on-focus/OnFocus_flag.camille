@@ -1,0 +1,34 @@
+machine OnFocus_flag /* Superposition. phase is retained. steadyFlag is the machine view of focus leaving the context unchanged. The gluing invariant is phase = steady exactly when steadyFlag is TRUE. */
+
+refines OnFocus
+
+sees WcagOnFocus
+
+variables
+  phase /* Retained from OnFocus. */
+  steadyFlag /* Focus did not initiate a change of context. Not a new OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag steadyFlag∈BOOL
+  @glue phase=steady⇔steadyFlag=TRUE /* Gluing invariant. Steady is exactly an unchanged context. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ idle
+  @init_flag steadyFlag ≔ FALSE
+  end
+
+  event receiveFocus /* Same guards as the abstract event. Sets the flag as the phase becomes steady. */
+  refines receiveFocus
+  any component
+  where
+  @grd_phase phase=idle
+  @grd_component component∈Component
+  then
+  @act_phase phase ≔ steady
+  @act_flag steadyFlag ≔ TRUE
+  end
+
+end

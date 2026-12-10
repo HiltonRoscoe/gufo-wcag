@@ -1,0 +1,14 @@
+context WcagKeyboardRelease /* Shallow carriers for clause 2.1.2. Component is wcag:UserInterfaceComponent. Phase is machine state and is not a gUFO class. The module does not import this file. */
+
+sets
+  Component /* Individuals of wcag:UserInterfaceComponent. Focus is not a second individual identical with the component. */
+  Phase /* held or released. Not an OWL class. */
+
+constants
+  held
+  released
+
+axioms
+  @phases partition(Phase,{held},{released}) /* The two phases are distinct and exhaust Phase. */
+
+end

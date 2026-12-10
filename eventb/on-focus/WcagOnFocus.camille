@@ -1,0 +1,14 @@
+context WcagOnFocus /* Shallow carriers for clause 3.2.1. Component is wcag:UserInterfaceComponent. Phase is machine state and is not a gUFO class. The module does not import this file. */
+
+sets
+  Component /* Individuals of wcag:UserInterfaceComponent. The component stays distinct from a change of context. */
+  Phase /* idle or steady. Not an OWL class. */
+
+constants
+  idle
+  steady
+
+axioms
+  @phases partition(Phase,{idle},{steady}) /* The two phases are distinct and exhaust Phase. */
+
+end

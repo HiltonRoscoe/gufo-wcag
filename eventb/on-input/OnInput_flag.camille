@@ -1,0 +1,35 @@
+machine OnInput_flag /* Superposition. phase is retained. steadyFlag is the machine view of an unadvised setting change that leaves context unchanged. The gluing invariant is phase = steady exactly when steadyFlag is TRUE. */
+
+refines OnInput
+
+sees WcagOnInput
+
+variables
+  phase /* Retained from OnInput. */
+  steadyFlag /* The setting change did not automatically change context. Not a new OWL class. */
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag steadyFlag∈BOOL
+  @glue phase=steady⇔steadyFlag=TRUE /* Gluing invariant. Steady is exactly no automatic change of context. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ open
+  @init_flag steadyFlag ≔ FALSE
+  end
+
+  event changeSetting /* Same guards as the abstract event. Sets the flag as the phase becomes steady. */
+  refines changeSetting
+  any component notice
+  where
+  @grd_phase phase=open
+  @grd_component component∈Component
+  @grd_notice notice=unadvised
+  then
+  @act_phase phase ≔ steady
+  @act_flag steadyFlag ≔ TRUE
+  end
+
+end

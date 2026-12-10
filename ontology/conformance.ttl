@@ -1,0 +1,247 @@
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#conformance> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-WCAG 2.1 conformance model"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """
+        Conformance model of WCAG 2.1. Reference rows are the spine comment.
+        This module imports gUFO and markup only.
+        No cited ontology is imported.
+        wcag:WebPage is not a subclass of an HTML document class.
+        gUFO, particular then stereotype:
+          WcagLanguage — abstract individual, then AbstractIndividualType.
+          WebContent, WebPage, UserInterfaceComponent, ConformanceClaim — object, then Kind or SubKind.
+          WebPageSet — object (collection), then Kind.
+          UserActivity — event, then EventType.
+          Technology, ConformanceLevel, Principle, Guideline, SuccessCriterion,
+            ConformanceRequirement, GlossaryEntry, InputPurpose — abstract individual,
+            then AbstractIndividualType.
+          ConformantWebContent and the level roles — object, then Role.
+          FailsSomeLevelACriterion — object, then Role.
+        A level AA claim includes level A. A level AAA claim includes AA and A.
+        A role that fails some level A criterion is disjoint with level A conformance
+        and with level AA conformance.
+    """@en .
+
+dcterms:license a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+
+wcag:WcagLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "WCAG language"@en ;
+    skos:definition "The rule-set of principles, guidelines, success criteria, and conformance requirements stated by one WCAG recommendation."@en ;
+    cov:clauseNumber "x5-conformance" .
+
+wcag:WebContent a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "web content"@en ;
+    skos:definition "Information and sensory experience a person encounters, including the markup or code that structures and presents it."@en ;
+    cov:clauseNumber "x6-glossary" ;
+    owl:disjointWith wcag:SuccessCriterion .
+
+wcag:WebPage a owl:Class , gufo:SubKind ;
+    rdfs:subClassOf wcag:WebContent ;
+    rdfs:label "web page"@en ;
+    skos:definition "A non-embedded resource obtained from a single URI, together with the other resources rendered with it as one unit."@en ;
+    cov:clauseNumber "x6-glossary" ;
+    owl:disjointWith wcag:WebPageSet .
+
+wcag:WebPageSet a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Collection ;
+    rdfs:label "set of web pages"@en ;
+    skos:definition "A collection of web pages that share a purpose and are produced by the same authoring party."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:UserInterfaceComponent a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "user interface component"@en ;
+    skos:definition "A part of content that a person perceives as one control for one function."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:UserActivity a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "user activity"@en ;
+    skos:definition "An event in which a person carries out the steps that finish one activity."@en ;
+    cov:clauseNumber "x5-2-3-complete-processes" ;
+    rdfs:comment "The glossary entry named process is the series as a defined term. This class is the event of carrying the series out."@en .
+
+wcag:Technology a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "technology"@en ;
+    skos:definition "A named way of encoding instructions that a user agent renders or executes."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:ConformanceClaim a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "conformance claim"@en ;
+    skos:definition "A structured statement that a page or a set of pages meets a named conformance level."@en ;
+    cov:clauseNumber "x5-3-conformance-claims-optional" ;
+    owl:disjointWith wcag:WebContent .
+
+wcag:ConformanceLevel a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "conformance level"@en ;
+    skos:definition "One of the three cumulative thresholds A, AA, and AAA."@en ;
+    owl:equivalentClass [ a owl:Class ; owl:oneOf ( wcag:levelA wcag:levelAA wcag:levelAAA ) ] ;
+    cov:clauseNumber "x5-2-1-conformance-level" .
+
+wcag:levelA a wcag:ConformanceLevel , owl:NamedIndividual ;
+    rdfs:label "level A"@en .
+wcag:levelAA a wcag:ConformanceLevel , owl:NamedIndividual ;
+    rdfs:label "level AA"@en ;
+    wcag:includesLevel wcag:levelA .
+wcag:levelAAA a wcag:ConformanceLevel , owl:NamedIndividual ;
+    rdfs:label "level AAA"@en ;
+    wcag:includesLevel wcag:levelAA , wcag:levelA .
+[ a owl:AllDifferent ; owl:distinctMembers ( wcag:levelA wcag:levelAA wcag:levelAAA ) ] .
+
+wcag:includesLevel a owl:ObjectProperty ;
+    rdfs:label "includes level"@en ;
+    skos:definition "Relates a conformance level to a level whose success criteria it also requires."@en ;
+    rdfs:domain wcag:ConformanceLevel ;
+    rdfs:range wcag:ConformanceLevel .
+
+wcag:Principle a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "principle"@en ;
+    skos:definition "A top organizing requirement that groups guidelines."@en ;
+    cov:clauseNumber "wcag-2-layers-of-guidance-0" ;
+    owl:disjointWith wcag:Guideline , wcag:SuccessCriterion , wcag:ConformanceRequirement .
+
+wcag:Guideline a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "guideline"@en ;
+    skos:definition "A group of success criteria under one principle."@en ;
+    owl:disjointWith wcag:SuccessCriterion , wcag:ConformanceRequirement .
+
+wcag:SuccessCriterion a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "success criterion"@en ;
+    skos:definition "A testable requirement on web content at one conformance level. Enumerated exceptions qualify the requirement and are not restated as a universal class restriction."@en ;
+    owl:disjointWith wcag:ConformanceRequirement .
+
+wcag:ConformanceRequirement a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "conformance requirement"@en ;
+    skos:definition "A requirement on how a page, a set of pages, or a claim meets a level, distinct from the success criteria."@en ;
+    cov:clauseNumber "x5-2-conformance-requirements" .
+
+wcag:ConformantWebContent a owl:Class , gufo:Role ;
+    rdfs:subClassOf wcag:WebContent ;
+    rdfs:label "conformant web content"@en ;
+    skos:definition "Web content in the role of meeting a claimed conformance level."@en ;
+    cov:clauseNumber "x5-conformance" .
+
+wcag:LevelAConformant a owl:Class , gufo:Role ;
+    rdfs:subClassOf wcag:ConformantWebContent ;
+    rdfs:label "level A conformant"@en ;
+    skos:definition "Web content that meets every level A success criterion."@en ;
+    owl:disjointWith wcag:FailsSomeLevelACriterion .
+
+wcag:LevelAAConformant a owl:Class , gufo:Role ;
+    rdfs:subClassOf wcag:LevelAConformant ;
+    rdfs:label "level AA conformant"@en ;
+    skos:definition "Web content that meets every level A and level AA success criterion."@en ;
+    owl:disjointWith wcag:FailsSomeLevelACriterion .
+
+wcag:LevelAAAConformant a owl:Class , gufo:Role ;
+    rdfs:subClassOf wcag:LevelAAConformant ;
+    rdfs:label "level AAA conformant"@en ;
+    skos:definition "Web content that meets every success criterion at levels A, AA, and AAA."@en .
+
+wcag:FailsSomeLevelACriterion a owl:Class , gufo:Role ;
+    rdfs:subClassOf wcag:WebContent ;
+    rdfs:label "fails some level A criterion"@en ;
+    skos:definition "Web content that fails at least one level A success criterion."@en .
+
+wcag:GlossaryEntry a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "glossary entry"@en ;
+    skos:definition "One defined meaning in the WCAG 2.1 glossary. The sRGB arithmetic of relative luminance is not an OWL class expression; the contrast thresholds are literals on the contrast criteria."@en ;
+    cov:clauseNumber "x6-glossary" .
+
+wcag:InputPurpose a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "input purpose"@en ;
+    skos:definition "A purpose of a control that collects information about the user of the content. The token is a label for the purpose, and another technology may use a different token for the same purpose."@en ;
+    cov:clauseNumber "x7-input-purposes-for-user-interface-components" ;
+    owl:equivalentClass [ a owl:Class ; owl:oneOf ( wcag:purpose-name wcag:purpose-honorific-prefix wcag:purpose-given-name wcag:purpose-additional-name wcag:purpose-family-name wcag:purpose-honorific-suffix wcag:purpose-nickname wcag:purpose-organization-title wcag:purpose-username wcag:purpose-new-password wcag:purpose-current-password wcag:purpose-organization wcag:purpose-street-address wcag:purpose-address-line1 wcag:purpose-address-line2 wcag:purpose-address-line3 wcag:purpose-address-level4 wcag:purpose-address-level3 wcag:purpose-address-level2 wcag:purpose-address-level1 wcag:purpose-country wcag:purpose-country-name wcag:purpose-postal-code wcag:purpose-cc-name wcag:purpose-cc-given-name wcag:purpose-cc-additional-name wcag:purpose-cc-family-name wcag:purpose-cc-number wcag:purpose-cc-exp wcag:purpose-cc-exp-month wcag:purpose-cc-exp-year wcag:purpose-cc-csc wcag:purpose-cc-type wcag:purpose-transaction-currency wcag:purpose-transaction-amount wcag:purpose-language wcag:purpose-bday wcag:purpose-bday-day wcag:purpose-bday-month wcag:purpose-bday-year wcag:purpose-sex wcag:purpose-url wcag:purpose-photo wcag:purpose-tel wcag:purpose-tel-country-code wcag:purpose-tel-national wcag:purpose-tel-area-code wcag:purpose-tel-local wcag:purpose-tel-local-prefix wcag:purpose-tel-local-suffix wcag:purpose-tel-extension wcag:purpose-email wcag:purpose-impp ) ] .
+
+wcag:atLevel a owl:ObjectProperty ;
+    rdfs:label "at level"@en ;
+    skos:definition "Relates a success criterion to the conformance level at which it applies."@en ;
+    rdfs:domain wcag:SuccessCriterion ;
+    rdfs:range wcag:ConformanceLevel .
+
+wcag:underGuideline a owl:ObjectProperty ;
+    rdfs:label "under guideline"@en ;
+    skos:definition "Relates a success criterion to its guideline."@en ;
+    rdfs:domain wcag:SuccessCriterion ;
+    rdfs:range wcag:Guideline .
+
+wcag:underPrinciple a owl:ObjectProperty ;
+    rdfs:label "under principle"@en ;
+    skos:definition "Relates a guideline to its principle."@en ;
+    rdfs:domain wcag:Guideline ;
+    rdfs:range wcag:Principle .
+
+wcag:claimsLevel a owl:ObjectProperty ;
+    rdfs:label "claims level"@en ;
+    skos:definition "Relates a conformance claim to the level it names."@en ;
+    rdfs:domain wcag:ConformanceClaim ;
+    rdfs:range wcag:ConformanceLevel .
+
+wcag:claimsAbout a owl:ObjectProperty ;
+    rdfs:label "claims about"@en ;
+    skos:definition "Relates a conformance claim to the web content it covers."@en ;
+    rdfs:domain wcag:ConformanceClaim ;
+    rdfs:range wcag:WebContent .
+
+wcag:introducedInEdition a owl:DatatypeProperty ;
+    rdfs:label "introduced in edition"@en ;
+    skos:definition "The WCAG 2 edition that first stated this success criterion."@en ;
+    rdfs:domain wcag:SuccessCriterion ;
+    rdfs:range xsd:string .
+
+wcag:minimumContrastRatio a owl:DatatypeProperty ;
+    rdfs:label "minimum contrast ratio"@en ;
+    skos:definition "The contrast-ratio threshold the criterion states, before its enumerated exceptions."@en ;
+    rdfs:domain wcag:SuccessCriterion ;
+    rdfs:range xsd:decimal .
+
+wcag:minimumTextResizePercent a owl:DatatypeProperty ;
+    rdfs:label "minimum text resize percent"@en ;
+    skos:definition "The text-resize percentage the criterion states, before its enumerated exceptions."@en ;
+    rdfs:domain wcag:SuccessCriterion ;
+    rdfs:range xsd:integer .
+
+wcag:minimumTargetCssPixels a owl:DatatypeProperty ;
+    rdfs:label "minimum target CSS pixels"@en ;
+    skos:definition "The target-size edge in CSS pixels the criterion states, before its enumerated exceptions."@en ;
+    rdfs:domain wcag:SuccessCriterion ;
+    rdfs:range xsd:integer .
+
+wcag:criterionNumber a owl:DatatypeProperty ;
+    rdfs:label "criterion number"@en ;
+    skos:definition "The dotted number of a success criterion, such as 1.1.1."@en ;
+    rdfs:domain wcag:SuccessCriterion ;
+    rdfs:range xsd:string .
+
+wcag:purposeToken a owl:DatatypeProperty ;
+    rdfs:label "purpose token"@en ;
+    skos:definition "The token this edition prints for an input purpose."@en ;
+    rdfs:domain wcag:InputPurpose ;
+    rdfs:range xsd:string .

@@ -1,0 +1,117 @@
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-WCAG 2.1 spine"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """
+        Phase 1 spine of Web Content Accessibility Guidelines (WCAG) 2.1,
+        W3C Recommendation, 6 May 2025.
+        The pinned copy is references/REC-WCAG21-20250506.html.
+        gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared in this file.
+        Domain classes are in ontology/conformance.ttl.
+        Success criteria and conformance-requirement individuals are in
+        ontology/criteria.ttl. Glossary entries and input purposes are in
+        ontology/glossary.ttl. Citation individuals are in
+        ontology/references.ttl. That file is not loaded by the gate.
+        wcag:specQuote is declared and unused. Definitions are original wording.
+        The ontology license is CC BY 4.0.
+
+        Tracks edition. WCAG 2.1, W3C Recommendation, 6 May 2025,
+        https://www.w3.org/TR/2025/REC-WCAG21-20250506/.
+        Family members recorded by formalize-everything, and not the tracks
+        edition: WCAG 2.0, W3C Recommendation, 11 December 2008;
+        UAAG 1.0, W3C Recommendation, 17 December 2002.
+        Catalog dependsOn gufo-html is the HTML row below. It is not an import.
+
+        gUFO. Import. http://purl.org/nemo/gufo#. Not a reference-table row.
+        markup. Import. https://hiltonroscoe.com/ns/gufo/markup#.
+        Not a reference-table row.
+
+        T1. None of the four shared owners is incorporated. This spine does
+        not import https://hiltonroscoe.com/ns/gufo/grove#,
+        https://hiltonroscoe.com/ns/gufo/xdm#,
+        https://hiltonroscoe.com/ns/gufo/xpath-functions#, or
+        https://hiltonroscoe.com/ns/gufo/serialization#. It does not declare
+        classes in those namespaces.
+
+        The bibliography is appendix C.1, titled informative. Section 5.1 says
+        an appendix does not create a conformance requirement. formalize-everything
+        records the same URLs as normative-reference edges under "C. References".
+        The pinned edition has no separate normative-references heading.
+        The rows use the bibliographic strings printed in the pinned edition.
+        The graph's pointer-events date is a later resolution of the undated
+        TR URL and is not the string in this edition.
+
+        CSS Values and Units Module Level 3, CRD, 22 March 2024.
+        https://hiltonroscoe.com/ns/gufo/css# models Cascading Style Sheets
+        Level 2 Revision 1 (CSS 2.1), W3C Recommendation 07 June 2011.
+        T2. Citation in ontology/references.ttl. Not an import. Not a subclass.
+        A success criterion is not a CSS value. No alignsWith.
+
+        HTML Standard, Living Standard, undated.
+        https://hiltonroscoe.com/ns/gufo/html# models HTML5, W3C Recommendation,
+        28 October 2014. T2. Citation. Not an import. Not a subclass.
+        This owner axiom is false of wcag:WebPage: an HTML5 document is an
+        HTML document of the 28 October 2014 recommendation. A WCAG web page
+        need not be an HTML document. The constructs are not the same idea,
+        so there is no alignsWith triple.
+
+        ISO 9241-391, undated bibliographic entry for photosensitive-seizure
+        test methods. No ontology. T4. Citation. The flash-threshold tables
+        are not declared in this namespace.
+
+        Pointer Events, W3C Recommendation 4 April 2019, the bibliographic
+        entry in this edition. No ontology. T4. Citation. Not the 2026 draft
+        the citation graph stored for the undated TR URL.
+
+        RFC 2119, March 1997. No ontology. T4. Citation. Section 5.1 uses the
+        keyword meanings. This module does not declare those keywords as classes.
+
+        IEC sRGB, bibliographic URL https://webstore.iec.ch/publication/6169.
+        No ontology. T4. Citation. The sRGB arithmetic of relative luminance
+        is not an OWL class expression and is not declared as an IEC class.
+
+        UAAG 1.0, W3C Recommendation 17 December 2002. Family member.
+        No ontology. T4. Citation. A user-agent checkpoint is not a web-content
+        success criterion. Not a subclass.
+
+        UNESCO International Standard Classification of Education, 1997.
+        No ontology. T4. Citation. Reading-level bands point at that
+        classification. The tables are not declared here.
+
+        WCAG 1.0, W3C Proposed Recommendation 5 May 1999. No ontology. T4.
+        Citation. A priority checkpoint is not a WCAG 2 level. Not a subclass.
+
+        WCAG 2.0, W3C Recommendation 11 December 2008. Family member.
+        No separate ontology. T4. Citation. This recommendation restates those
+        criteria as its own success-criterion individuals. Not an import.
+
+        WCAG 2.2 is named in the introduction as a possible later interim
+        version, with no dated bibliographic entry. T4. Citation. Not the
+        modeled edition. Its criteria are not declared here.
+
+        Do not add a gufo:Kind of gufo:Object to give the spine a class.
+        Follow gufo-harness/docs/gufo-use-rules.md.
+        Do not paste specification text.
+    """@en .
+
+dcterms:license a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+
+wcag:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .

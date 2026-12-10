@@ -1,0 +1,903 @@
+@prefix wcag: <https://hiltonroscoe.com/ns/gufo/wcag#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+<https://hiltonroscoe.com/ns/gufo/wcag#criteria> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> ,
+                <https://hiltonroscoe.com/ns/gufo/markup#> ,
+                <https://hiltonroscoe.com/ns/gufo/wcag#conformance> ;
+    dc:title "gUFO-WCAG 2.1 principles, guidelines, and success criteria"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    rdfs:comment """Closed sets of this edition. Each success criterion is an individual of wcag:SuccessCriterion. Exceptions are not universal class restrictions. This module does not import a cited ontology."""@en .
+
+dcterms:license a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+cov:clauseNumber a owl:AnnotationProperty .
+
+# Declared in this file so literal triples are data assertions, not annotations.
+wcag:atLevel a owl:ObjectProperty .
+wcag:underGuideline a owl:ObjectProperty .
+wcag:underPrinciple a owl:ObjectProperty .
+wcag:introducedInEdition a owl:DatatypeProperty .
+wcag:criterionNumber a owl:DatatypeProperty .
+wcag:minimumContrastRatio a owl:DatatypeProperty .
+wcag:minimumTextResizePercent a owl:DatatypeProperty .
+wcag:minimumTargetCssPixels a owl:DatatypeProperty .
+
+wcag:p-x1-perceivable a wcag:Principle ;
+    rdfs:label "1.   Perceivable"@en ;
+    skos:definition "Users can perceive the information and the interface components."@en ;
+    cov:clauseNumber "x1-perceivable" .
+
+wcag:p-x2-operable a wcag:Principle ;
+    rdfs:label "2.  Operable"@en ;
+    skos:definition "Users can operate the interface and move through the content."@en ;
+    cov:clauseNumber "x2-operable" .
+
+wcag:p-x3-understandable a wcag:Principle ;
+    rdfs:label "3.   Understandable"@en ;
+    skos:definition "Users can understand the information and how to operate the interface."@en ;
+    cov:clauseNumber "x3-understandable" .
+
+wcag:p-x4-robust a wcag:Principle ;
+    rdfs:label "4.   Robust"@en ;
+    skos:definition "Content can be interpreted by a wide range of user agents, including assistive technologies."@en ;
+    cov:clauseNumber "x4-robust" .
+
+wcag:g-x1-1-text-alternatives a wcag:Guideline ;
+    rdfs:label "Guideline 1.1  Text Alternatives"@en ;
+    skos:definition "Text alternatives are provided for non-text content."@en ;
+    wcag:underPrinciple wcag:p-x1-perceivable ;
+    cov:clauseNumber "x1-1-text-alternatives" .
+
+wcag:g-x1-2-time-based-media a wcag:Guideline ;
+    rdfs:label "Guideline 1.2  Time-based Media"@en ;
+    skos:definition "Alternatives are provided for time-based media."@en ;
+    wcag:underPrinciple wcag:p-x1-perceivable ;
+    cov:clauseNumber "x1-2-time-based-media" .
+
+wcag:g-x1-3-adaptable a wcag:Guideline ;
+    rdfs:label "Guideline 1.3  Adaptable"@en ;
+    skos:definition "Content can be presented in different ways without losing information or structure."@en ;
+    wcag:underPrinciple wcag:p-x1-perceivable ;
+    cov:clauseNumber "x1-3-adaptable" .
+
+wcag:g-x1-4-distinguishable a wcag:Guideline ;
+    rdfs:label "Guideline 1.4  Distinguishable"@en ;
+    skos:definition "Users can see and hear content, including separating foreground from background."@en ;
+    wcag:underPrinciple wcag:p-x1-perceivable ;
+    cov:clauseNumber "x1-4-distinguishable" .
+
+wcag:g-x2-1-keyboard-accessible a wcag:Guideline ;
+    rdfs:label "Guideline 2.1  Keyboard Accessible"@en ;
+    skos:definition "Functionality is available from a keyboard."@en ;
+    wcag:underPrinciple wcag:p-x2-operable ;
+    cov:clauseNumber "x2-1-keyboard-accessible" .
+
+wcag:g-x2-2-enough-time a wcag:Guideline ;
+    rdfs:label "Guideline 2.2  Enough Time"@en ;
+    skos:definition "Users have enough time to read and use content."@en ;
+    wcag:underPrinciple wcag:p-x2-operable ;
+    cov:clauseNumber "x2-2-enough-time" .
+
+wcag:g-x2-3-seizures-and-physical-reactions a wcag:Guideline ;
+    rdfs:label "Guideline 2.3  Seizures and Physical Reactions"@en ;
+    skos:definition "Content does not cause seizures or physical reactions."@en ;
+    wcag:underPrinciple wcag:p-x2-operable ;
+    cov:clauseNumber "x2-3-seizures-and-physical-reactions" .
+
+wcag:g-x2-4-navigable a wcag:Guideline ;
+    rdfs:label "Guideline 2.4  Navigable"@en ;
+    skos:definition "Users can navigate, find content, and tell where they are."@en ;
+    wcag:underPrinciple wcag:p-x2-operable ;
+    cov:clauseNumber "x2-4-navigable" .
+
+wcag:g-x2-5-input-modalities a wcag:Guideline ;
+    rdfs:label "Guideline 2.5  Input Modalities"@en ;
+    skos:definition "Users can operate content through inputs beyond a keyboard."@en ;
+    wcag:underPrinciple wcag:p-x2-operable ;
+    cov:clauseNumber "x2-5-input-modalities" .
+
+wcag:g-x3-1-readable a wcag:Guideline ;
+    rdfs:label "Guideline 3.1  Readable"@en ;
+    skos:definition "Text content is readable and understandable."@en ;
+    wcag:underPrinciple wcag:p-x3-understandable ;
+    cov:clauseNumber "x3-1-readable" .
+
+wcag:g-x3-2-predictable a wcag:Guideline ;
+    rdfs:label "Guideline 3.2  Predictable"@en ;
+    skos:definition "Pages appear and operate in predictable ways."@en ;
+    wcag:underPrinciple wcag:p-x3-understandable ;
+    cov:clauseNumber "x3-2-predictable" .
+
+wcag:g-x3-3-input-assistance a wcag:Guideline ;
+    rdfs:label "Guideline 3.3  Input Assistance"@en ;
+    skos:definition "Users are helped to avoid and correct mistakes."@en ;
+    wcag:underPrinciple wcag:p-x3-understandable ;
+    cov:clauseNumber "x3-3-input-assistance" .
+
+wcag:g-x4-1-compatible a wcag:Guideline ;
+    rdfs:label "Guideline 4.1  Compatible"@en ;
+    skos:definition "Compatibility with current and future user agents, including assistive technologies, is maximized."@en ;
+    wcag:underPrinciple wcag:p-x4-robust ;
+    cov:clauseNumber "x4-1-compatible" .
+
+wcag:sc-x1-1-1-non-text-content a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.1.1  Non-text Content"@en ;
+    skos:definition "Testable requirement 1.1.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.1.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-1-text-alternatives ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-1-1-non-text-content" .
+
+wcag:sc-x1-2-1-audio-only-and-video-only-prerecorded a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.1  Audio-only and Video-only (Prerecorded)"@en ;
+    skos:definition "Testable requirement 1.2.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-1-audio-only-and-video-only-prerecorded" .
+
+wcag:sc-x1-2-2-captions-prerecorded a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.2  Captions (Prerecorded)"@en ;
+    skos:definition "Testable requirement 1.2.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-2-captions-prerecorded" .
+
+wcag:sc-x1-2-3-audio-description-or-media-alternative-prerecorded a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.3  Audio Description or Media Alternative (Prerecorded)"@en ;
+    skos:definition "Testable requirement 1.2.3 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.3" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-3-audio-description-or-media-alternative-prerecorded" .
+
+wcag:sc-x1-2-4-captions-live a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.4  Captions (Live)"@en ;
+    skos:definition "Testable requirement 1.2.4 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.4" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-4-captions-live" .
+
+wcag:sc-x1-2-5-audio-description-prerecorded a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.5  Audio Description (Prerecorded)"@en ;
+    skos:definition "Testable requirement 1.2.5 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.5" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-5-audio-description-prerecorded" .
+
+wcag:sc-x1-2-6-sign-language-prerecorded a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.6  Sign Language (Prerecorded)"@en ;
+    skos:definition "Testable requirement 1.2.6 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.6" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-6-sign-language-prerecorded" .
+
+wcag:sc-x1-2-7-extended-audio-description-prerecorded a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.7  Extended Audio Description (Prerecorded)"@en ;
+    skos:definition "Testable requirement 1.2.7 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.7" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-7-extended-audio-description-prerecorded" .
+
+wcag:sc-x1-2-8-media-alternative-prerecorded a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.8  Media Alternative (Prerecorded)"@en ;
+    skos:definition "Testable requirement 1.2.8 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.8" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-8-media-alternative-prerecorded" .
+
+wcag:sc-x1-2-9-audio-only-live a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.2.9  Audio-only (Live)"@en ;
+    skos:definition "Testable requirement 1.2.9 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.2.9" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-2-time-based-media ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-2-9-audio-only-live" .
+
+wcag:sc-x1-3-1-info-and-relationships a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.3.1  Info and Relationships"@en ;
+    skos:definition "Testable requirement 1.3.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.3.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-3-adaptable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-3-1-info-and-relationships" .
+
+wcag:sc-x1-3-2-meaningful-sequence a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.3.2  Meaningful Sequence"@en ;
+    skos:definition "Testable requirement 1.3.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.3.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-3-adaptable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-3-2-meaningful-sequence" .
+
+wcag:sc-x1-3-3-sensory-characteristics a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.3.3  Sensory Characteristics"@en ;
+    skos:definition "Testable requirement 1.3.3 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.3.3" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-3-adaptable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-3-3-sensory-characteristics" .
+
+wcag:sc-x1-3-4-orientation a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.3.4  Orientation"@en ;
+    skos:definition "Testable requirement 1.3.4 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.3.4" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-3-adaptable ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x1-3-4-orientation" .
+
+wcag:sc-x1-3-5-identify-input-purpose a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.3.5  Identify Input Purpose"@en ;
+    skos:definition "Testable requirement 1.3.5 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.3.5" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-3-adaptable ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x1-3-5-identify-input-purpose" .
+
+wcag:sc-x1-3-6-identify-purpose a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.3.6  Identify Purpose"@en ;
+    skos:definition "Testable requirement 1.3.6 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.3.6" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-3-adaptable ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x1-3-6-identify-purpose" .
+
+wcag:sc-x1-4-1-use-of-color a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.1  Use of Color"@en ;
+    skos:definition "Testable requirement 1.4.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-4-1-use-of-color" .
+
+wcag:sc-x1-4-2-audio-control a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.2  Audio Control"@en ;
+    skos:definition "Testable requirement 1.4.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-4-2-audio-control" .
+
+wcag:sc-x1-4-3-contrast-minimum a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.3  Contrast (Minimum)"@en ;
+    skos:definition "Testable requirement 1.4.3 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.3" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    wcag:minimumContrastRatio "4.5"^^xsd:decimal ;
+    cov:clauseNumber "x1-4-3-contrast-minimum" .
+
+wcag:sc-x1-4-4-resize-text a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.4  Resize Text"@en ;
+    skos:definition "Testable requirement 1.4.4 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.4" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    wcag:minimumTextResizePercent "200"^^xsd:integer ;
+    cov:clauseNumber "x1-4-4-resize-text" .
+
+wcag:sc-x1-4-5-images-of-text a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.5  Images of Text"@en ;
+    skos:definition "Testable requirement 1.4.5 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.5" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-4-5-images-of-text" .
+
+wcag:sc-x1-4-6-contrast-enhanced a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.6  Contrast (Enhanced)"@en ;
+    skos:definition "Testable requirement 1.4.6 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.6" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    wcag:minimumContrastRatio "7.0"^^xsd:decimal ;
+    cov:clauseNumber "x1-4-6-contrast-enhanced" .
+
+wcag:sc-x1-4-7-low-or-no-background-audio a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.7  Low or No Background Audio"@en ;
+    skos:definition "Testable requirement 1.4.7 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.7" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-4-7-low-or-no-background-audio" .
+
+wcag:sc-x1-4-8-visual-presentation a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.8  Visual Presentation"@en ;
+    skos:definition "Testable requirement 1.4.8 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.8" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-4-8-visual-presentation" .
+
+wcag:sc-x1-4-9-images-of-text-no-exception a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.9  Images of Text (No Exception)"@en ;
+    skos:definition "Testable requirement 1.4.9 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.9" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x1-4-9-images-of-text-no-exception" .
+
+wcag:sc-x1-4-10-reflow a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.10  Reflow"@en ;
+    skos:definition "Testable requirement 1.4.10 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.10" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x1-4-10-reflow" .
+
+wcag:sc-x1-4-11-non-text-contrast a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.11  Non-text Contrast"@en ;
+    skos:definition "Testable requirement 1.4.11 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.11" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.1" ;
+    wcag:minimumContrastRatio "3.0"^^xsd:decimal ;
+    cov:clauseNumber "x1-4-11-non-text-contrast" .
+
+wcag:sc-x1-4-12-text-spacing a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.12  Text Spacing"@en ;
+    skos:definition "Testable requirement 1.4.12 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.12" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x1-4-12-text-spacing" .
+
+wcag:sc-x1-4-13-content-on-hover-or-focus a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 1.4.13  Content on Hover or Focus"@en ;
+    skos:definition "Testable requirement 1.4.13 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "1.4.13" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x1-4-distinguishable ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x1-4-13-content-on-hover-or-focus" .
+
+wcag:sc-x2-1-1-keyboard a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.1.1  Keyboard"@en ;
+    skos:definition "Testable requirement 2.1.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.1.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-1-keyboard-accessible ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-1-1-keyboard" .
+
+wcag:sc-x2-1-2-no-keyboard-trap a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.1.2  No Keyboard Trap"@en ;
+    skos:definition "Testable requirement 2.1.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.1.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-1-keyboard-accessible ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-1-2-no-keyboard-trap" .
+
+wcag:sc-x2-1-3-keyboard-no-exception a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.1.3  Keyboard (No Exception)"@en ;
+    skos:definition "Testable requirement 2.1.3 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.1.3" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-1-keyboard-accessible ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-1-3-keyboard-no-exception" .
+
+wcag:sc-x2-1-4-character-key-shortcuts a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.1.4  Character Key Shortcuts"@en ;
+    skos:definition "Testable requirement 2.1.4 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.1.4" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-1-keyboard-accessible ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x2-1-4-character-key-shortcuts" .
+
+wcag:sc-x2-2-1-timing-adjustable a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.2.1  Timing Adjustable"@en ;
+    skos:definition "Testable requirement 2.2.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.2.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-2-enough-time ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-2-1-timing-adjustable" .
+
+wcag:sc-x2-2-2-pause-stop-hide a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.2.2  Pause, Stop, Hide"@en ;
+    skos:definition "Testable requirement 2.2.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.2.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-2-enough-time ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-2-2-pause-stop-hide" .
+
+wcag:sc-x2-2-3-no-timing a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.2.3  No Timing"@en ;
+    skos:definition "Testable requirement 2.2.3 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.2.3" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-2-enough-time ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-2-3-no-timing" .
+
+wcag:sc-x2-2-4-interruptions a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.2.4  Interruptions"@en ;
+    skos:definition "Testable requirement 2.2.4 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.2.4" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-2-enough-time ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-2-4-interruptions" .
+
+wcag:sc-x2-2-5-re-authenticating a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.2.5  Re-authenticating"@en ;
+    skos:definition "Testable requirement 2.2.5 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.2.5" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-2-enough-time ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-2-5-re-authenticating" .
+
+wcag:sc-x2-2-6-timeouts a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.2.6  Timeouts"@en ;
+    skos:definition "Testable requirement 2.2.6 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.2.6" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-2-enough-time ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x2-2-6-timeouts" .
+
+wcag:sc-x2-3-1-three-flashes-or-below-threshold a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.3.1  Three Flashes or Below Threshold"@en ;
+    skos:definition "Testable requirement 2.3.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.3.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-3-seizures-and-physical-reactions ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-3-1-three-flashes-or-below-threshold" .
+
+wcag:sc-x2-3-2-three-flashes a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.3.2  Three Flashes"@en ;
+    skos:definition "Testable requirement 2.3.2 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.3.2" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-3-seizures-and-physical-reactions ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-3-2-three-flashes" .
+
+wcag:sc-x2-3-3-animation-from-interactions a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.3.3  Animation from Interactions"@en ;
+    skos:definition "Testable requirement 2.3.3 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.3.3" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-3-seizures-and-physical-reactions ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x2-3-3-animation-from-interactions" .
+
+wcag:sc-x2-4-1-bypass-blocks a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.1  Bypass Blocks"@en ;
+    skos:definition "Testable requirement 2.4.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-1-bypass-blocks" .
+
+wcag:sc-x2-4-2-page-titled a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.2  Page Titled"@en ;
+    skos:definition "Testable requirement 2.4.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-2-page-titled" .
+
+wcag:sc-x2-4-3-focus-order a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.3  Focus Order"@en ;
+    skos:definition "Testable requirement 2.4.3 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.3" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-3-focus-order" .
+
+wcag:sc-x2-4-4-link-purpose-in-context a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.4  Link Purpose (In Context)"@en ;
+    skos:definition "Testable requirement 2.4.4 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.4" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-4-link-purpose-in-context" .
+
+wcag:sc-x2-4-5-multiple-ways a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.5  Multiple Ways"@en ;
+    skos:definition "Testable requirement 2.4.5 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.5" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-5-multiple-ways" .
+
+wcag:sc-x2-4-6-headings-and-labels a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.6  Headings and Labels"@en ;
+    skos:definition "Testable requirement 2.4.6 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.6" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-6-headings-and-labels" .
+
+wcag:sc-x2-4-7-focus-visible a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.7  Focus Visible"@en ;
+    skos:definition "Testable requirement 2.4.7 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.7" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-7-focus-visible" .
+
+wcag:sc-x2-4-8-location a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.8  Location"@en ;
+    skos:definition "Testable requirement 2.4.8 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.8" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-8-location" .
+
+wcag:sc-x2-4-9-link-purpose-link-only a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.9  Link Purpose (Link Only)"@en ;
+    skos:definition "Testable requirement 2.4.9 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.9" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-9-link-purpose-link-only" .
+
+wcag:sc-x2-4-10-section-headings a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.4.10  Section Headings"@en ;
+    skos:definition "Testable requirement 2.4.10 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.4.10" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-4-navigable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x2-4-10-section-headings" .
+
+wcag:sc-x2-5-1-pointer-gestures a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.5.1  Pointer Gestures"@en ;
+    skos:definition "Testable requirement 2.5.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.5.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-5-input-modalities ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x2-5-1-pointer-gestures" .
+
+wcag:sc-x2-5-2-pointer-cancellation a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.5.2  Pointer Cancellation"@en ;
+    skos:definition "Testable requirement 2.5.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.5.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-5-input-modalities ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x2-5-2-pointer-cancellation" .
+
+wcag:sc-x2-5-3-label-in-name a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.5.3  Label in Name"@en ;
+    skos:definition "Testable requirement 2.5.3 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.5.3" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-5-input-modalities ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x2-5-3-label-in-name" .
+
+wcag:sc-x2-5-4-motion-actuation a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.5.4  Motion Actuation"@en ;
+    skos:definition "Testable requirement 2.5.4 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.5.4" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x2-5-input-modalities ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x2-5-4-motion-actuation" .
+
+wcag:sc-x2-5-5-target-size a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.5.5  Target Size"@en ;
+    skos:definition "Testable requirement 2.5.5 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.5.5" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-5-input-modalities ;
+    wcag:introducedInEdition "2.1" ;
+    wcag:minimumTargetCssPixels "44"^^xsd:integer ;
+    cov:clauseNumber "x2-5-5-target-size" .
+
+wcag:sc-x2-5-6-concurrent-input-mechanisms a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 2.5.6  Concurrent Input Mechanisms"@en ;
+    skos:definition "Testable requirement 2.5.6 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "2.5.6" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x2-5-input-modalities ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x2-5-6-concurrent-input-mechanisms" .
+
+wcag:sc-x3-1-1-language-of-page a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.1.1  Language of Page"@en ;
+    skos:definition "Testable requirement 3.1.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.1.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x3-1-readable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-1-1-language-of-page" .
+
+wcag:sc-x3-1-2-language-of-parts a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.1.2  Language of Parts"@en ;
+    skos:definition "Testable requirement 3.1.2 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.1.2" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x3-1-readable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-1-2-language-of-parts" .
+
+wcag:sc-x3-1-3-unusual-words a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.1.3  Unusual Words"@en ;
+    skos:definition "Testable requirement 3.1.3 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.1.3" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x3-1-readable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-1-3-unusual-words" .
+
+wcag:sc-x3-1-4-abbreviations a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.1.4  Abbreviations"@en ;
+    skos:definition "Testable requirement 3.1.4 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.1.4" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x3-1-readable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-1-4-abbreviations" .
+
+wcag:sc-x3-1-5-reading-level a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.1.5  Reading Level"@en ;
+    skos:definition "Testable requirement 3.1.5 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.1.5" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x3-1-readable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-1-5-reading-level" .
+
+wcag:sc-x3-1-6-pronunciation a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.1.6  Pronunciation"@en ;
+    skos:definition "Testable requirement 3.1.6 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.1.6" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x3-1-readable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-1-6-pronunciation" .
+
+wcag:sc-x3-2-1-on-focus a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.2.1  On Focus"@en ;
+    skos:definition "Testable requirement 3.2.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.2.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x3-2-predictable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-2-1-on-focus" .
+
+wcag:sc-x3-2-2-on-input a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.2.2  On Input"@en ;
+    skos:definition "Testable requirement 3.2.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.2.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x3-2-predictable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-2-2-on-input" .
+
+wcag:sc-x3-2-3-consistent-navigation a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.2.3  Consistent Navigation"@en ;
+    skos:definition "Testable requirement 3.2.3 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.2.3" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x3-2-predictable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-2-3-consistent-navigation" .
+
+wcag:sc-x3-2-4-consistent-identification a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.2.4  Consistent Identification"@en ;
+    skos:definition "Testable requirement 3.2.4 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.2.4" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x3-2-predictable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-2-4-consistent-identification" .
+
+wcag:sc-x3-2-5-change-on-request a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.2.5  Change on Request"@en ;
+    skos:definition "Testable requirement 3.2.5 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.2.5" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x3-2-predictable ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-2-5-change-on-request" .
+
+wcag:sc-x3-3-1-error-identification a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.3.1  Error Identification"@en ;
+    skos:definition "Testable requirement 3.3.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.3.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x3-3-input-assistance ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-3-1-error-identification" .
+
+wcag:sc-x3-3-2-labels-or-instructions a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.3.2  Labels or Instructions"@en ;
+    skos:definition "Testable requirement 3.3.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.3.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x3-3-input-assistance ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-3-2-labels-or-instructions" .
+
+wcag:sc-x3-3-3-error-suggestion a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.3.3  Error Suggestion"@en ;
+    skos:definition "Testable requirement 3.3.3 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.3.3" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x3-3-input-assistance ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-3-3-error-suggestion" .
+
+wcag:sc-x3-3-4-error-prevention-legal-financial-data a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.3.4  Error Prevention (Legal, Financial, Data)"@en ;
+    skos:definition "Testable requirement 3.3.4 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.3.4" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x3-3-input-assistance ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-3-4-error-prevention-legal-financial-data" .
+
+wcag:sc-x3-3-5-help a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.3.5  Help"@en ;
+    skos:definition "Testable requirement 3.3.5 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.3.5" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x3-3-input-assistance ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-3-5-help" .
+
+wcag:sc-x3-3-6-error-prevention-all a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 3.3.6  Error Prevention (All)"@en ;
+    skos:definition "Testable requirement 3.3.6 at level AAA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "3.3.6" ;
+    wcag:atLevel wcag:levelAAA ;
+    wcag:underGuideline wcag:g-x3-3-input-assistance ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x3-3-6-error-prevention-all" .
+
+wcag:sc-x4-1-1-parsing a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 4.1.1  Parsing"@en ;
+    skos:definition "Testable requirement 4.1.1 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "4.1.1" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x4-1-compatible ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x4-1-1-parsing" .
+
+wcag:sc-x4-1-2-name-role-value a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 4.1.2  Name, Role, Value"@en ;
+    skos:definition "Testable requirement 4.1.2 at level A. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "4.1.2" ;
+    wcag:atLevel wcag:levelA ;
+    wcag:underGuideline wcag:g-x4-1-compatible ;
+    wcag:introducedInEdition "2.0" ;
+    cov:clauseNumber "x4-1-2-name-role-value" .
+
+wcag:sc-x4-1-3-status-messages a wcag:SuccessCriterion ;
+    rdfs:label "Success Criterion 4.1.3  Status Messages"@en ;
+    skos:definition "Testable requirement 4.1.3 at level AA. Enumerated exceptions qualify it and are not a universal class restriction."@en ;
+    wcag:criterionNumber "4.1.3" ;
+    wcag:atLevel wcag:levelAA ;
+    wcag:underGuideline wcag:g-x4-1-compatible ;
+    wcag:introducedInEdition "2.1" ;
+    cov:clauseNumber "x4-1-3-status-messages" .
+
+wcag:req-conformance a wcag:ConformanceRequirement ;
+    rdfs:label "5.  Conformance"@en ;
+    skos:definition "Conformance to this recommendation is meeting the conformance requirements for one whole page at one level."@en ;
+    cov:clauseNumber "x5-conformance" .
+
+wcag:req-interpreting a wcag:ConformanceRequirement ;
+    rdfs:label "5.1  Interpreting Normative Requirements"@en ;
+    skos:definition "The main clauses state the requirements a conformance claim depends on. Introductory material, appendices, diagrams, examples, and notes do not add such requirements. The RFC 2119 keywords keep the meanings given in that RFC."@en ;
+    cov:clauseNumber "x5-1-interpreting-normative-requirements" .
+
+wcag:req-set a wcag:ConformanceRequirement ;
+    rdfs:label "5.2  Conformance Requirements"@en ;
+    skos:definition "Conformance means meeting every conformance requirement in this section, not a subset chosen by the author."@en ;
+    cov:clauseNumber "x5-2-conformance-requirements" .
+
+wcag:req-level a wcag:ConformanceRequirement ;
+    rdfs:label "5.2.1  Conformance Level"@en ;
+    skos:definition "A claim names level A, AA, or AAA for the whole page. The page meets every success criterion at that level and at every level that level includes. Criteria restated from the 2008 recommendation are part of this set."@en ;
+    cov:clauseNumber "x5-2-1-conformance-level" .
+
+wcag:req-full-pages a wcag:ConformanceRequirement ;
+    rdfs:label "5.2.2  Full pages"@en ;
+    skos:definition "Conformance is judged for a full web page. Meeting a criterion on one region does not excuse the rest of that page."@en ;
+    cov:clauseNumber "x5-2-2-full-pages" .
+
+wcag:req-complete-processes a wcag:ConformanceRequirement ;
+    rdfs:label "5.2.3  Complete processes"@en ;
+    skos:definition "When a web page is one step of a user activity, every page of that activity meets the claimed level."@en ;
+    cov:clauseNumber "x5-2-3-complete-processes" .
+
+wcag:req-accessibility-supported a wcag:ConformanceRequirement ;
+    rdfs:label "5.2.4  Only Accessibility-Supported Ways of Using Technologies"@en ;
+    skos:definition "A page relies only on uses of technology that assistive technologies and accessibility features of user agents support."@en ;
+    cov:clauseNumber "x5-2-4-only-accessibility-supported-ways-of-using-technologies" .
+
+wcag:req-non-interference a wcag:ConformanceRequirement ;
+    rdfs:label "5.2.5  Non-Interference"@en ;
+    skos:definition "Content that the claim does not rely on still leaves the rest of the page usable, including keyboard operation, controlled audio, and flashes within the threshold."@en ;
+    cov:clauseNumber "x5-2-5-non-interference" .
+
+wcag:req-claims-optional a wcag:ConformanceRequirement ;
+    rdfs:label "5.3  Conformance Claims (Optional)"@en ;
+    skos:definition "A page can conform without publishing a conformance claim."@en ;
+    cov:clauseNumber "x5-3-conformance-claims-optional" .
+
+wcag:req-claim-required-parts a wcag:ConformanceRequirement ;
+    rdfs:label "5.3.1  Required Components of a Conformance Claim"@en ;
+    skos:definition "A published claim includes the date, the guidelines title, the level, the URI of the pages or set of pages, and the technologies relied upon."@en ;
+    cov:clauseNumber "x5-3-1-required-components-of-a-conformance-claim" .
+
+wcag:req-claim-optional-parts a wcag:ConformanceRequirement ;
+    rdfs:label "5.3.2  Optional Components of a Conformance Claim"@en ;
+    skos:definition "A published claim may add further facts, such as criteria met beyond the named level. Those facts are not required for the claim to exist."@en ;
+    cov:clauseNumber "x5-3-2-optional-components-of-a-conformance-claim" .
+
+wcag:req-partial-third-party a wcag:ConformanceRequirement ;
+    rdfs:label "5.4  Statement of Partial Conformance - Third Party Content"@en ;
+    skos:definition "An author may state that a page would conform if content from a third party, which the author does not control, were removed."@en ;
+    cov:clauseNumber "x5-4-statement-of-partial-conformance-third-party-content" .
+
+wcag:req-partial-language a wcag:ConformanceRequirement ;
+    rdfs:label "5.5  Statement of Partial Conformance - Language"@en ;
+    skos:definition "An author may state that a page would conform if content in a human language the author does not support were removed."@en ;
+    cov:clauseNumber "x5-5-statement-of-partial-conformance-language" .

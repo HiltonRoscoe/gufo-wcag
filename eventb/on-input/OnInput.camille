@@ -1,0 +1,27 @@
+machine OnInput /* Abstract machine for clause 3.2.2. An unadvised change of a setting does not automatically change context. */
+
+sees WcagOnInput
+
+variables
+  phase /* Current input phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ open
+  end
+
+  event changeSetting /* Changing the setting does not automatically change context when the user was not advised. */
+  any component notice
+  where
+  @grd_phase phase=open
+  @grd_component component∈Component
+  @grd_notice notice=unadvised
+  then
+  @act_phase phase ≔ steady
+  end
+
+end

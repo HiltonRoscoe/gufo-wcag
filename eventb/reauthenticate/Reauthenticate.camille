@@ -1,0 +1,26 @@
+machine Reauthenticate /* Abstract machine for clause 2.2.5. After the session has expired, re-authentication continues the activity. */
+
+sees WcagReauthenticate
+
+variables
+  phase /* Current session phase of the activity. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ expired
+  end
+
+  event continueActivity /* The user continues the activity after re-authenticating. */
+  any activity
+  where
+  @grd_phase phase=expired
+  @grd_activity activity∈Activity
+  then
+  @act_phase phase ≔ continued
+  end
+
+end

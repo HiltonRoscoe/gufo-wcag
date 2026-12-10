@@ -22,6 +22,24 @@ Definitions in the Turtle are original wording. `wcag:specQuote` is declared and
 
 When the gate fails, use `skills/ontology-inconsistency-triage/`. Fix a modeling error. Stop when the specification text does not force the reading.
 
+## Event-B
+
+Read with `skills/eventb-spec-reading/SKILL.md` against WCAG 2.1, W3C Recommendation, 6 May 2025, in `references/REC-WCAG21-20250506.html`.
+
+For a success criterion the closure document is `https://hiltonroscoe.com/ns/gufo/wcag#criteria`. That document imports `https://hiltonroscoe.com/ns/gufo/wcag#conformance`, which imports gUFO and markup. HTML, CSS, and a user-agent ontology are citations, not imports. Markup is not restated. `ci/upstream.lock` stays on `main`. Callers of `gufo-ci` stay on `main`.
+
+Five sentences are transitions. Each development is Camille text: one context, one abstract machine, and one concrete machine. The concrete event adds a flag. The gluing invariant is the link the proof discharges. No Rodin save is committed.
+
+| Directory | Clause | Event | After-value |
+|---|---|---|---|
+| `eventb/on-focus/` | 3.2.1 | none | `steady` |
+| `eventb/on-input/` | 3.2.2 | none | `steady` |
+| `eventb/keyboard-release/` | 2.1.2 | none | `released` |
+| `eventb/reauthenticate/` | 2.2.5 | `wcag:UserActivity` | `continued` |
+| `eventb/hover-remain/` | 1.4.13 hoverable passage | none | `remaining` |
+
+`wcag:UserActivity` is the continuation after a signed-in session ends. Clause 5.2.3 requires every page of a process to conform and does not change that activity's phase. Every other passage is registered in `eventb/behavior-coverage.ttl`. The reasoned modules do not import `https://hiltonroscoe.com/ns/gufo/eventb-coverage#`.
+
 ## Layout
 
 ```

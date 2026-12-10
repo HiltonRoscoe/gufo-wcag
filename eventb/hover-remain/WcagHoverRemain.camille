@@ -1,0 +1,14 @@
+context WcagHoverRemain /* Shallow carriers for the hoverable passage of clause 1.4.13. Content is wcag:WebContent. Phase is machine state and is not a gUFO class. The module does not import this file. */
+
+sets
+  Content /* Individuals of wcag:WebContent. Additional content stays distinct from the pointer. */
+  Phase /* triggered or remaining. Not an OWL class. */
+
+constants
+  triggered
+  remaining
+
+axioms
+  @phases partition(Phase,{triggered},{remaining}) /* The two phases are distinct and exhaust Phase. */
+
+end

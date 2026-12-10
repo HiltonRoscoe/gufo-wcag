@@ -1,0 +1,14 @@
+context WcagReauthenticate /* Shallow carriers for clause 2.2.5. Activity is wcag:UserActivity. Phase is machine state and is not a gUFO class. The preserved flag is not a data class. The module does not import this file. */
+
+sets
+  Activity /* Individuals of wcag:UserActivity. The activity stays distinct from the data it carries. */
+  Phase /* expired or continued. Not an OWL class. */
+
+constants
+  expired
+  continued
+
+axioms
+  @phases partition(Phase,{expired},{continued}) /* The two phases are distinct and exhaust Phase. */
+
+end

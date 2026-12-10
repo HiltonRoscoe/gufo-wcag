@@ -1,0 +1,26 @@
+machine OnFocus /* Abstract machine for clause 3.2.1. Receiving focus leaves the context unchanged. */
+
+sees WcagOnFocus
+
+variables
+  phase /* Current focus phase. */
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ idle
+  end
+
+  event receiveFocus /* A user interface component receives focus and does not initiate a change of context. */
+  any component
+  where
+  @grd_phase phase=idle
+  @grd_component component∈Component
+  then
+  @act_phase phase ≔ steady
+  end
+
+end
